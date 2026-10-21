@@ -10,7 +10,7 @@ import { countries, flagEmoji } from "@/lib/countries";
  * submitted via a hidden input.
  */
 export default function CountrySelect() {
-  const [code, setCode] = useState("US");
+  const [code, setCode] = useState("AU");
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const rootRef = useRef<HTMLDivElement>(null);

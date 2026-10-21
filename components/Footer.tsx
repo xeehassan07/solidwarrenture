@@ -9,8 +9,8 @@ export default function Footer() {
         <div className="grid gap-10 lg:grid-cols-[1.4fr_repeat(2,1fr)]">
           <div>
             <div className="flex items-center gap-2.5 font-semibold text-foreground">
-              <span className="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-accent to-accent-2 text-sm font-bold text-white">
-                S
+              <span className="grid h-8 w-8 place-items-center rounded-lg bg-accent text-sm font-bold text-white">
+                N
               </span>
               {site.name}
             </div>

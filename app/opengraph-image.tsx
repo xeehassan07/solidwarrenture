@@ -17,8 +17,8 @@ export default function OpenGraphImage() {
           justifyContent: "center",
           alignItems: "flex-start",
           padding: "80px",
-          background: "linear-gradient(135deg, #eff6ff 0%, #ffffff 55%)",
-          fontFamily: "Plus Jakarta Sans, system-ui, sans-serif",
+          background: "#f7f6fb",
+          fontFamily: "Manrope, system-ui, sans-serif",
         }}
       >
         <div
@@ -34,7 +34,7 @@ export default function OpenGraphImage() {
               width: "64px",
               height: "64px",
               borderRadius: "16px",
-              background: "linear-gradient(135deg, #2563eb, #1d4ed8)",
+              background: "#7c3aed",
               color: "#ffffff",
               display: "flex",
               alignItems: "center",
@@ -43,10 +43,10 @@ export default function OpenGraphImage() {
               fontWeight: 700,
             }}
           >
-            S
+            N
           </div>
-          <div style={{ color: "#0f172a", fontSize: "28px", fontWeight: 600 }}>
-            Solid Warranture
+          <div style={{ color: "#17141f", fontSize: "28px", fontWeight: 600 }}>
+            Noble Venmere
           </div>
         </div>
 
@@ -54,7 +54,7 @@ export default function OpenGraphImage() {
           style={{
             display: "flex",
             flexDirection: "column",
-            color: "#0f172a",
+            color: "#17141f",
             fontSize: "68px",
             fontWeight: 700,
             lineHeight: 1.12,
@@ -63,18 +63,18 @@ export default function OpenGraphImage() {
           }}
         >
           <span>AI-powered automated trading</span>
-          <span style={{ color: "#2563eb" }}>without reading charts all day</span>
+          <span style={{ color: "#7c3aed" }}>without reading charts all day</span>
         </div>
 
         <div
           style={{
             marginTop: "28px",
-            color: "#64748b",
+            color: "#5f5b6e",
             fontSize: "30px",
             maxWidth: "820px",
           }}
         >
-          Crypto, forex, equities & commodities - $250 minimum deposit, no
+          Crypto, forex, equities & commodities - A$250 minimum deposit, no
           subscription fee, full control, 24/7 support.
         </div>
       </div>

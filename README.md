@@ -1,19 +1,19 @@
-# Solid Warranture - Landing Page
+# Noble Venmere - Landing Page
 
-A production-grade, SEO/AEO/GEO-optimized landing page for the **"Solid Warranture"**
-keyword, built with **Next.js 16 (App Router) + TypeScript + Tailwind CSS v4**.
+A production-grade, SEO/AEO/GEO-optimized landing page for the **"Noble Venmere"**
+keyword, built with **Next.js 16 (App Router) + TypeScript + Tailwind CSS v4** and
+targeting **Australia** (AUD pricing, `en_AU` locale, ASIC-aware disclosure).
 
 The page is a single static-rendered landing page for an AI-assisted multi-market
-trading platform, engineered to out-rank the four competitor domains on
+trading platform, engineered to rank across
 **SEO** (search engines), **AEO** (answer engines) and **GEO** (generative engines).
 
 ---
 
 ## Why this beats the competitors
 
-The competitor sites (solid-warranture.com / solidwarranture.com /
-solid-warranture.net / solid-warranture.online) share the same weaknesses. This
-build closes every one of them:
+Most trading-platform landing pages share the same weaknesses. This build closes
+every one of them:
 
 | Gap in competitors | What this build does |
 |---|---|
@@ -32,7 +32,7 @@ build closes every one of them:
 - **SEO** - correct metadata, canonical URL, `sitemap.xml`, `robots.txt`, semantic
   HTML, one focused `h1`, fast static rendering (server components, no client JS),
   accessible markup, internal anchor navigation.
-- **AEO (answer engines)** - a dedicated **"What is Solid Warranture?"** definition
+- **AEO (answer engines)** - a dedicated **"What is Noble Venmere?"** definition
   (first sentence is a complete answer), a 10-question FAQ where every answer is
   concise and self-contained, and `FAQPage` + `HowTo` schema so engines can lift
   answers without parsing the whole page.
@@ -60,13 +60,16 @@ Search engines penalize unsupported claims. The following are **placeholders** a
 must be swapped for your real, verifiable data:
 
 1. **Domain** - `lib/site.ts` → `site.url`. Set `NEXT_PUBLIC_SITE_URL` in your
-   environment (e.g. `.env.local` or Vercel) to your production domain.
+   environment (e.g. `.env.local` or Vercel) to your production domain (the default
+   is `https://noblevenmere-au.com`).
 2. **Metrics** - `lib/content.ts` → `stats`, `pricing` minimums, and the
    `reviews` quotes. Replace with real numbers and genuine testimonials.
-3. **Contact & socials** - `lib/site.ts` → `contact` and `social` URLs.
-4. **Legal pages** - the footer links to `/privacy`, `/terms`, `/risk`, `/cookies`.
-   Create these routes (add `app/privacy/page.tsx`, etc.) before launch, or point
-   them to your real policy URLs.
+3. **Contact & socials** - `lib/site.ts` → `contact` and `social` URLs (email,
+   phone and social handles are placeholders).
+4. **Legal entity** - `lib/site.ts` → `legalName` ("Noble Venmere Pty Ltd" is a
+   placeholder; use your real registered entity and ABN).
+5. **Legal pages** - the footer links to `/privacy`, `/terms`, `/risk`, `/cookies`.
+   Review these for your actual regulatory position before launch.
 
 > Note on reviews: aggregate-rating schema is deliberately **not** included.
 > Google requires ratings to be genuine and verifiable - add `AggregateRating`

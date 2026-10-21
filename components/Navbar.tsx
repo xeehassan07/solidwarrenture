@@ -10,12 +10,12 @@ export default function Navbar() {
           className="flex items-center gap-2.5 font-semibold tracking-tight text-foreground"
         >
           <span
-            className="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-accent to-accent-2 text-sm font-bold text-white"
+            className="grid h-8 w-8 place-items-center rounded-lg bg-accent text-sm font-bold text-white"
             aria-hidden
           >
-            S
+            N
           </span>
-          <span>Solid&nbsp;Warranture</span>
+          <span>Noble&nbsp;Venmere</span>
         </a>
 
         <nav aria-label="Primary" className="hidden items-center gap-7 lg:flex">

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PageJsonLd } from "@/components/JsonLd";
+import { openGraphImage } from "@/lib/site";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import TrustBar from "@/components/TrustBar";
@@ -14,12 +15,27 @@ import Faq from "@/components/Faq";
 import Cta from "@/components/Cta";
 import Footer from "@/components/Footer";
 
+const title = "Noble Venmere | AI-Powered Automated Trading Platform for Australia";
+const description =
+  "Noble Venmere is an AI-powered automated trading platform for Australian traders that monitors live market data 24/7 across crypto, forex, equities and commodities - then trades for you or hands you the signals to trade manually. A$250 minimum deposit, no subscription fee.";
+
 export const metadata: Metadata = {
   title: {
-    absolute: "Solid Warranture | AI-Powered Automated Trading Platform",
+    absolute: title,
   },
-  description:
-    "Solid Warranture is an AI-powered automated trading platform that monitors live market data 24/7 across crypto, forex, equities and commodities - then trades for you or hands you the signals to trade manually. $250 minimum deposit, no subscription fee.",
+  description,
+  openGraph: {
+    ...openGraphImage,
+    title,
+    description,
+    url: "/",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
 };
 
 export default function Home() {

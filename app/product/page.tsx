@@ -248,22 +248,21 @@ export default function ProductPage() {
         {/* 4. Step into Crypto! (CTA) */}
         <section className="py-20 sm:py-24">
           <Container>
-            <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-accent to-accent-2 px-8 py-16 text-center">
-              <div className="bg-grid-soft pointer-events-none absolute inset-0" aria-hidden />
+            <div className="relative overflow-hidden rounded-3xl bg-accent px-8 py-16 text-center">
               <div className="relative">
-                <span className="text-xs font-semibold uppercase tracking-[0.18em] text-blue-200">
+                <span className="text-xs font-semibold uppercase tracking-[0.18em] text-violet-200">
                   {page.stepIntoCrypto.eyebrow}
                 </span>
                 <h2 className="mx-auto mt-3 max-w-2xl text-3xl font-bold tracking-tight text-white sm:text-4xl">
                   {page.stepIntoCrypto.title}
                 </h2>
-                <p className="mx-auto mt-4 max-w-xl text-lg text-blue-100">
+                <p className="mx-auto mt-4 max-w-xl text-lg text-violet-100">
                   {page.stepIntoCrypto.body}
                 </p>
                 <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
                   <a
                     href={page.stepIntoCrypto.primary.href}
-                    className="inline-flex w-full items-center justify-center rounded-xl bg-white px-7 py-3.5 text-base font-semibold text-accent transition-colors hover:bg-blue-50 sm:w-auto"
+                    className="inline-flex w-full items-center justify-center rounded-xl bg-white px-7 py-3.5 text-base font-semibold text-accent transition-colors hover:bg-violet-50 sm:w-auto"
                   >
                     {page.stepIntoCrypto.primary.label}
                   </a>

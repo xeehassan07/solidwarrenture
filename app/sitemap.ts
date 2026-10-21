@@ -24,7 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${siteUrl}/solid-warreture-review`,
+      url: `${siteUrl}/noble-venmere-review`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.9,

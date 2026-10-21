@@ -11,21 +11,22 @@
 
 export const site = {
   /** Canonical production origin. Set NEXT_PUBLIC_SITE_URL in production. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://warranturesolid.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://noblevenmere-au.com",
 
-  /** Brand name - keep the exact keyword "Solid Warranture" here. */
-  name: "Solid Warranture",
-  legalName: "Solid Warranture Ltd.",
-  tagline: "AI trading platform",
+  /** Brand name - keep the exact keyword "Noble Venmere" here. */
+  name: "Noble Venmere",
+  legalName: "Noble Venmere Pty Ltd",
+  tagline: "AI trading platform for Australia",
 
   description:
-    "Solid Warranture is an AI-powered automated trading platform that monitors live market data 24/7 across crypto, forex, equities and commodities - then either places trades for you or hands you the signals to trade manually. $250 minimum deposit, no subscription fee.",
+    "Noble Venmere is an AI-powered automated trading platform for Australian traders that monitors live market data 24/7 across crypto, forex, equities and commodities - then either places trades for you or hands you the signals to trade manually. A$250 minimum deposit, no subscription fee.",
 
   /** Primary keyword + related terms for metadata and semantic markup. */
   keywords: [
-    "Solid Warranture",
-    "AI trading platform",
-    "automated trading",
+    "Noble Venmere",
+    "Noble Venmere Australia",
+    "AI trading platform Australia",
+    "automated trading Australia",
     "automated trading platform",
     "automate trading",
     "algorithmic trading",
@@ -35,30 +36,30 @@ export const site = {
     "automated market analysis",
     "smarter trading",
     "smart trading assistant",
-    "crypto trading platform",
-    "forex trading platform",
+    "crypto trading platform Australia",
+    "forex trading platform Australia",
     "crypto trading",
     "forex trading",
     "stock trading",
     "multi-market trading",
     "trading platform",
-    "online trading",
+    "online trading Australia",
     "AI trading signals",
   ],
 
-  language: "en",
-  locale: "en_US",
+  language: "en-AU",
+  locale: "en_AU",
 
   contact: {
-    email: "support@warranturesolid.com",
-    phone: "+44 20 0000 0000",
+    email: "support@noblevenmere-au.com",
+    phone: "+61 2 8000 0000",
   },
 
   social: {
-    twitter: "https://twitter.com/solidwarranture",
-    linkedin: "https://linkedin.com/company/solid-warranture",
-    facebook: "https://facebook.com/solidwarranture",
-    telegram: "https://t.me/solidwarranture",
+    twitter: "https://twitter.com/noblevenmere",
+    linkedin: "https://linkedin.com/company/noble-venmere",
+    facebook: "https://facebook.com/noblevenmere",
+    telegram: "https://t.me/noblevenmere",
   },
 
   /** The year shown in the footer copyright. */

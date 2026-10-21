@@ -1,19 +1,19 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Sora, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import { Space_Grotesk, Manrope, JetBrains_Mono } from "next/font/google";
 import { site, siteUrl } from "@/lib/site";
 import { SiteJsonLd } from "@/components/JsonLd";
 import "./globals.css";
 
-const sora = Sora({
-  variable: "--font-sora",
+const grotesk = Space_Grotesk({
+  variable: "--font-grotesk",
   subsets: ["latin"],
   display: "swap",
-  weight: ["600", "700"],
+  weight: ["400", "500", "600", "700"],
 });
 
-const jakarta = Plus_Jakarta_Sans({
-  variable: "--font-jakarta",
+const manrope = Manrope({
+  variable: "--font-manrope",
   subsets: ["latin"],
   display: "swap",
   weight: ["400", "500", "600", "700"],
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   category: "finance",
   alternates: {
     canonical: "/",
-    languages: { en: "/" },
+    languages: { "en-AU": "/" },
   },
   openGraph: {
     type: "website",
@@ -80,8 +80,8 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
-      className={`${sora.variable} ${jakarta.variable} ${jetbrains.variable}`}
+      lang="en-AU"
+      className={`${grotesk.variable} ${manrope.variable} ${jetbrains.variable}`}
       // Extensions (e.g. ColorZilla) and some browsers mutate the <html>/<body>
       // attributes before hydration (e.g. `cz-shortcut-listen="true"`). Suppress
       // the resulting false-positive hydration warnings on these two tags.

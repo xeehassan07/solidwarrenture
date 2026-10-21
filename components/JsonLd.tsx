@@ -122,9 +122,9 @@ export function PageJsonLd({ pathname = "/" }: { pathname?: string }) {
   const howTo = {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    name: "How to start trading on Solid Warranture",
+    name: "How to start trading on Noble Venmere",
     description:
-      "Open a Solid Warranture account, fund it, choose how you trade and monitor and withdraw - in four steps.",
+      "Open a Noble Venmere account, fund it, choose how you trade and monitor and withdraw - in four steps.",
     totalTime: "PT5M",
     step: steps.map((step, i) => ({
       "@type": "HowToStep",
@@ -138,17 +138,17 @@ export function PageJsonLd({ pathname = "/" }: { pathname?: string }) {
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": `${siteUrl}/#service`,
-    name: "Solid Warranture AI trading platform",
+    name: "Noble Venmere AI trading platform",
     description: definition.long,
     serviceType: "Online trading platform",
     provider: { "@id": `${siteUrl}/#organization` },
-    areaServed: "Worldwide",
+    areaServed: "Australia",
     category: "Financial services",
     offers: {
       "@type": "Offer",
       price: "0",
       priceCurrency: "AUD",
-      description: "Free to open an account; minimum deposit applies.",
+      description: "Free to open an account; A$250 minimum deposit applies.",
     },
   };
 
@@ -198,9 +198,9 @@ export function HowItWorksJsonLd() {
   const howTo = {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    name: "How to start trading on Solid Warranture",
+    name: "How to start trading on Noble Venmere",
     description:
-      "A step-by-step guide to opening a Solid Warranture account, funding it, setting a strategy and withdrawing - in four steps.",
+      "A step-by-step guide to opening a Noble Venmere account, funding it, setting a strategy and withdrawing - in four steps.",
     totalTime: "PT15M",
     step: howItWorksPage.steps.map((step, i) => ({
       "@type": "HowToStep",
@@ -238,7 +238,7 @@ export function HowItWorksJsonLd() {
  * "scam or legit" verdict cleanly.
  */
 export function ReviewArticleJsonLd() {
-  const pathname = "/solid-warreture-review";
+  const pathname = "/noble-venmere-review";
   const url = `${siteUrl}${pathname}`;
 
   const webpage = {
@@ -263,7 +263,7 @@ export function ReviewArticleJsonLd() {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Solid Warreture review",
+        name: "Noble Venmere review",
         item: url,
       },
     ],
@@ -282,7 +282,7 @@ export function ReviewArticleJsonLd() {
     author: { "@id": `${siteUrl}/#organization` },
     publisher: { "@id": `${siteUrl}/#organization` },
     mainEntityOfPage: { "@type": "WebPage", "@id": `${url}#webpage` },
-    about: [{ "@type": "Thing", name: "Solid Warranture" }],
+    about: [{ "@type": "Thing", name: "Noble Venmere" }],
   };
 
   const faqPage = {

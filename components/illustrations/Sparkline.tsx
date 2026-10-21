@@ -1,17 +1,14 @@
-import { useId } from "react";
-
 /**
  * A tiny inline price sparkline used on the market cards - a subtle "trading
- * data" visual that keeps the minimal aesthetic intact.
+ * data" visual that keeps the minimal aesthetic intact. Flat fill, no gradient.
  */
 export default function Sparkline({
   values,
-  color = "#2563eb",
+  color = "#7c3aed",
 }: {
   values: number[];
   color?: string;
 }) {
-  const id = useId();
   const w = 96;
   const h = 32;
   const min = Math.min(...values);
@@ -36,13 +33,7 @@ export default function Sparkline({
       preserveAspectRatio="none"
       aria-hidden
     >
-      <defs>
-        <linearGradient id={id} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stopColor={color} stopOpacity="0.18" />
-          <stop offset="100%" stopColor={color} stopOpacity="0" />
-        </linearGradient>
-      </defs>
-      <path d={area} fill={`url(#${id})`} />
+      <path d={area} fill={color} fillOpacity="0.12" />
       <path
         d={line}
         fill="none"
