@@ -1,63 +1,27 @@
 import type { MetadataRoute } from "next";
 import { siteUrl } from "@/lib/site";
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
+/**
+ * Per-page lastModified dates. When a page's content changes, bump its date
+ * here so crawlers re-visit the right pages.
+ */
+const pages = [
+  { url: "", date: "2026-10-22" },
+  { url: "/product", date: "2026-10-22" },
+  { url: "/how-it-works", date: "2026-10-22" },
+  { url: "/noble-venmere-review", date: "2026-10-21" },
+  { url: "/about", date: "2026-10-22" },
+  { url: "/contact", date: "2026-10-22" },
+  { url: "/register", date: "2026-10-01" },
+  { url: "/privacy", date: "2026-10-21" },
+  { url: "/terms", date: "2026-10-21" },
+  { url: "/risk", date: "2026-10-01" },
+  { url: "/cookies", date: "2026-10-01" },
+];
 
-  return [
-    {
-      url: siteUrl,
-      lastModified,
-      changeFrequency: "weekly",
-      priority: 1,
-    },
-    {
-      url: `${siteUrl}/product`,
-      lastModified,
-      changeFrequency: "monthly",
-      priority: 0.9,
-    },
-    {
-      url: `${siteUrl}/how-it-works`,
-      lastModified,
-      changeFrequency: "monthly",
-      priority: 0.9,
-    },
-    {
-      url: `${siteUrl}/noble-venmere-review`,
-      lastModified,
-      changeFrequency: "monthly",
-      priority: 0.9,
-    },
-    {
-      url: `${siteUrl}/register`,
-      lastModified,
-      changeFrequency: "monthly",
-      priority: 0.5,
-    },
-    {
-      url: `${siteUrl}/privacy`,
-      lastModified,
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-    {
-      url: `${siteUrl}/terms`,
-      lastModified,
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-    {
-      url: `${siteUrl}/risk`,
-      lastModified,
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-    {
-      url: `${siteUrl}/cookies`,
-      lastModified,
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-  ];
+export default function sitemap(): MetadataRoute.Sitemap {
+  return pages.map((p) => ({
+    url: `${siteUrl}${p.url}`,
+    lastModified: new Date(p.date),
+  }));
 }

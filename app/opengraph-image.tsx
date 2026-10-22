@@ -74,7 +74,7 @@ export default function OpenGraphImage() {
             maxWidth: "820px",
           }}
         >
-          Crypto, forex, equities & commodities - A$250 minimum deposit, no
+          Crypto, forex, stocks, commodities & indices - A$250 minimum deposit, no
           subscription fee, full control, 24/7 support.
         </div>
       </div>

@@ -19,7 +19,7 @@ export const site = {
   tagline: "AI trading platform for Australia",
 
   description:
-    "Noble Venmere is an AI-powered automated trading platform for Australian traders that monitors live market data 24/7 across crypto, forex, equities and commodities - then either places trades for you or hands you the signals to trade manually. A$250 minimum deposit, no subscription fee.",
+    "Noble Venmere is an AI trading platform for Australia. Auto-trade or follow AI signals on crypto, forex, stocks and more. A$250 minimum, no subscription fee.",
 
   /** Primary keyword + related terms for metadata and semantic markup. */
   keywords: [

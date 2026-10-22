@@ -9,7 +9,7 @@ import PageHero from "@/components/PageHero";
 import { Container, SectionHeading } from "@/components/ui";
 
 export const metadata: Metadata = {
-  title: reviewArticle.meta.title,
+  title: { absolute: reviewArticle.meta.title },
   description: reviewArticle.meta.description,
   alternates: { canonical: "/noble-venmere-review" },
   openGraph: {
@@ -65,7 +65,7 @@ function Cross() {
 export default function NobleVenmereReviewPage() {
   const page = reviewArticle;
   const published = new Date(
-    page.meta.datePublished + "T00:00:00Z",
+    page.meta.dateModified + "T00:00:00Z",
   ).toLocaleDateString("en-GB", {
     day: "numeric",
     month: "long",

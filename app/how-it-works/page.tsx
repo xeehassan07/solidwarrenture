@@ -9,7 +9,7 @@ import { Container, SectionHeading } from "@/components/ui";
 import PageHero from "@/components/PageHero";
 
 export const metadata: Metadata = {
-  title: howItWorksPage.meta.title,
+  title: { absolute: howItWorksPage.meta.title },
   description: howItWorksPage.meta.description,
   alternates: { canonical: "/how-it-works" },
   openGraph: {

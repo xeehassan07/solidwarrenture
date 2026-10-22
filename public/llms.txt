@@ -1,0 +1,11 @@
+# Noble Venmere
+> AI trading platform for Australian traders. Auto-trading or manual trading with AI signals across crypto, forex, stocks, commodities and indices. A$250 minimum deposit, no subscription fee. Provides technology tools only, not financial advice.
+
+## Pages
+- [Home](https://noblevenmere-au.com/)
+- [Product](https://noblevenmere-au.com/product)
+- [How it works](https://noblevenmere-au.com/how-it-works)
+- [Review](https://noblevenmere-au.com/noble-venmere-review)
+- [About](https://noblevenmere-au.com/about)
+- [Contact](https://noblevenmere-au.com/contact)
+- [Risk disclosure](https://noblevenmere-au.com/risk)

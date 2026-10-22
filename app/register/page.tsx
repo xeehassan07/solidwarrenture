@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { registerPage } from "@/lib/content";
-import { openGraphImage } from "@/lib/site";
+import { openGraphImage, site } from "@/lib/site";
 import { RegisterJsonLd } from "@/components/JsonLd";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -14,14 +14,14 @@ export const metadata: Metadata = {
   alternates: { canonical: "/register" },
   openGraph: {
     ...openGraphImage,
-    title: registerPage.meta.title,
+    title: `${registerPage.meta.title} | ${site.name}`,
     description: registerPage.meta.description,
     url: "/register",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: registerPage.meta.title,
+    title: `${registerPage.meta.title} | ${site.name}`,
     description: registerPage.meta.description,
   },
 };

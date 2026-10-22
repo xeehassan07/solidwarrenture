@@ -9,7 +9,7 @@ import PageHero from "@/components/PageHero";
 import Sparkline from "@/components/illustrations/Sparkline";
 
 export const metadata: Metadata = {
-  title: productPage.meta.title,
+  title: { absolute: productPage.meta.title },
   description: productPage.meta.description,
   alternates: { canonical: "/product" },
   openGraph: {
@@ -245,7 +245,7 @@ export default function ProductPage() {
           </Container>
         </section>
 
-        {/* 4. Step into Crypto! (CTA) */}
+        {/* 4. Trade every market from one account (CTA) */}
         <section className="py-20 sm:py-24">
           <Container>
             <div className="relative overflow-hidden rounded-3xl bg-accent px-8 py-16 text-center">
