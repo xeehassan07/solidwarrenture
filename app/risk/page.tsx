@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: legalPages.risk.meta.title,
   description: legalPages.risk.meta.description,
   alternates: { canonical: "/risk" },
+  robots: { index: false, follow: true },
   openGraph: {
     ...openGraphImage,
     title: `${legalPages.risk.meta.title} | ${site.name}`,

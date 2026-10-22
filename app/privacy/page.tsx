@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: legalPages.privacy.meta.title,
   description: legalPages.privacy.meta.description,
   alternates: { canonical: "/privacy" },
+  robots: { index: false, follow: true },
   openGraph: {
     ...openGraphImage,
     title: `${legalPages.privacy.meta.title} | ${site.name}`,

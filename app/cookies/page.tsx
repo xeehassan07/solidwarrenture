@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: legalPages.cookies.meta.title,
   description: legalPages.cookies.meta.description,
   alternates: { canonical: "/cookies" },
+  robots: { index: false, follow: true },
   openGraph: {
     ...openGraphImage,
     title: `${legalPages.cookies.meta.title} | ${site.name}`,
