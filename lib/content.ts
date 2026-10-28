@@ -190,7 +190,7 @@ export const security = {
 
 export const fees = {
   eyebrow: "Pricing",
-  title: "Fees, in plain English",
+  title: "No hidden fees. No surprises.",
   items: [
     { label: "Account opening", value: "Free" },
     { label: "Subscription fee", value: "$0" },
@@ -201,7 +201,7 @@ export const fees = {
     { label: "Withdrawal time", value: "1 business day" },
     { label: "Inactivity fee", value: "None" },
   ],
-  note: "Every charge is shown before you confirm a trade. No hidden fees, ever.",
+  note: "Every charge is shown before you confirm a trade.",
 } as const;
 
 export const comparison = {
@@ -288,19 +288,19 @@ export const faqs: Faq[] = [
       "Yes - Noble Venmere is a genuine trading platform built on transparent, technology-based tools. We are not a get-rich-quick scheme, and we will never promise returns that no platform can honestly make. What we do offer is clear pricing, full control of your funds, and security you can verify.\n\nAs with any form of trading, there is risk - so read our Risk Disclosure and only trade money you can afford to lose.",
   },
   {
+    question: "Is Noble Venmere regulated?",
+    answer:
+      "Noble Venmere operates with institutional-grade security and a full compliance framework - KYC identity verification, segregated operational accounts, and regular third-party audits.\n\nNoble Venmere is not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. We are upfront about this because you deserve to know exactly where you stand before you deposit.",
+  },
+  {
     question: "How does Noble Venmere work?",
     answer:
       "You create an account, fund it with an A$250 minimum deposit, then choose how you want to trade. Switch on auto-trading to let the platform place trades on your behalf, or trade manually with AI signals. You keep control of your account and can withdraw at any time.",
   },
   {
-    question: "Can Noble Venmere trade for me automatically?",
+    question: "Can Noble Venmere trade automatically, or can I trade manually?",
     answer:
-      "Yes. In auto-trading mode the platform places trades on your behalf, following the rules and risk limits you set. You can switch it off and trade manually whenever you like.",
-  },
-  {
-    question: "Can I trade manually instead?",
-    answer:
-      "Yes. Noble Venmere hands you machine-learning signals that flag setups in real time, so you can place your own trades manually. You decide, the platform executes.",
+      "Both. In auto-trading mode the platform places trades on your behalf, following the rules and risk limits you set. Or trade manually - Noble Venmere hands you machine-learning signals that flag setups in real time, so you place your own trades. You decide, and you can switch modes any time.",
   },
   {
     question: "Which markets can I trade on Noble Venmere?",
@@ -308,69 +308,14 @@ export const faqs: Faq[] = [
       "You can trade five asset classes from one account: cryptocurrency, forex, stocks, commodities and indices - with real-time pricing and one-tap execution on each instrument.",
   },
   {
-    question: "What is the minimum deposit to start?",
+    question: "What is the minimum deposit, and are there any fees?",
     answer:
-      "Accounts open with a minimum deposit of A$250, and there is no subscription fee. Your deposit is your trading capital, not a fee, and it can be withdrawn at any time.",
-  },
-  {
-    question: "Why is there an A$250 minimum deposit?",
-    answer:
-      "The A$250 minimum is your trading capital, not a fee. It's set low enough to start small while leaving your account with enough balance to trade properly. You keep full control of it and can withdraw anytime.",
-  },
-  {
-    question: "Is there a subscription fee?",
-    answer:
-      "No. Noble Venmere has no subscription fee. You fund your account with an A$250 minimum deposit, which remains your trading capital.",
-  },
-  {
-    question: "Why choose Noble Venmere over a traditional broker?",
-    answer:
-      "The main difference is automation and pricing. Auto-trading lets the platform place trades for you, or you can trade manually with AI signals - and there's no subscription fee. Traditional brokers typically charge ongoing fees and expect you to watch the markets yourself.",
+      "Accounts open with a minimum deposit of A$250, which stays your trading capital - not a fee. There is no subscription fee, no commissions, no withdrawal fees and no inactivity fees. Spreads start from 0.2 pips, and every charge is shown before you confirm a trade.",
   },
   {
     question: "Is Noble Venmere safe?",
     answer:
       "Security includes 256-bit TLS encryption, two-factor authentication, segregated operational accounts, KYC identity verification and cold-storage custody for the majority of crypto assets.",
-  },
-  {
-    question: "Is Noble Venmere regulated?",
-    answer:
-      "Noble Venmere operates with institutional-grade security and a full compliance framework - KYC identity verification, segregated operational accounts, and regular third-party audits.\n\nNoble Venmere is not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. We are upfront about this because you deserve to know exactly where you stand before you deposit.",
-  },
-  {
-    question: "Can I lose money with automated trading?",
-    answer:
-      "Yes. Automation removes the watching, not the risk. The platform follows the rules and limits you set, but markets move against every strategy sometimes, and you can lose some or all of your deposit. Set stop-loss and daily limits, and only trade money you can afford to lose.",
-  },
-  {
-    question: "How do I withdraw my funds?",
-    answer:
-      "Request a withdrawal from your dashboard at any time. Withdrawals typically complete within 1 business day, and any applicable fees are shown before you confirm.",
-  },
-  {
-    question: "Does Noble Venmere give financial advice?",
-    answer:
-      "No. Noble Venmere provides technology and information tools only. It does not give personal financial advice, and no return is guaranteed. You are responsible for your own trading decisions.",
-  },
-  {
-    question: "Do I need trading experience?",
-    answer:
-      "No. Noble Venmere is built for people who want market exposure without reading charts all day. Auto-trading handles the repetitive work, and the signals help you learn as you go.",
-  },
-  {
-    question: "What is algorithmic trading?",
-    answer:
-      "Algorithmic trading uses computer programs to follow rules and place trades automatically. Noble Venmere applies this to auto-trading - the platform watches the markets and places trades on your behalf according to the rules you set.",
-  },
-  {
-    question: "Can I trade on my mobile phone?",
-    answer:
-      "Yes. The platform is fully responsive and offers a mobile experience with push alerts and biometric login, so you can monitor and trade from any device.",
-  },
-  {
-    question: "Is Noble Venmere available in Australia?",
-    answer:
-      "Yes - Noble Venmere is built for Australian residents. You can open an account if you are 18 or older and complete identity verification (KYC).",
   },
 ] as const;
 
