@@ -34,7 +34,7 @@ export default function Faq() {
                   />
                 </svg>
               </summary>
-              <p className="mt-3 text-sm leading-relaxed text-muted">
+              <p className="mt-3 whitespace-pre-line text-sm leading-relaxed text-muted">
                 {faq.answer}
               </p>
             </details>

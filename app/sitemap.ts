@@ -7,7 +7,7 @@ import { siteUrl } from "@/lib/site";
  * /risk, /cookies) are noindex, so they are intentionally left out.
  */
 const pages = [
-  { url: "", date: "2026-10-22" },
+  { url: "", date: "2026-10-28" },
   { url: "/product", date: "2026-10-22" },
   { url: "/how-it-works", date: "2026-10-22" },
   { url: "/noble-venmere-review", date: "2026-10-21" },

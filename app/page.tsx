@@ -9,7 +9,9 @@ import HowItWorks from "@/components/HowItWorks";
 import Markets from "@/components/Markets";
 import Features from "@/components/Features";
 import Security from "@/components/Security";
+import Fees from "@/components/Fees";
 import Comparison from "@/components/Comparison";
+import RightForYou from "@/components/RightForYou";
 import Reviews from "@/components/Reviews";
 import Faq from "@/components/Faq";
 import Cta from "@/components/Cta";
@@ -51,7 +53,9 @@ export default function Home() {
         <Markets />
         <Features />
         <Security />
+        <Fees />
         <Comparison />
+        <RightForYou />
         <Reviews />
         <Faq />
         <Cta />

@@ -31,7 +31,6 @@ export function SiteJsonLd() {
     slogan: site.tagline,
     foundingDate: String(site.foundingYear),
     email: site.contact.email,
-    telephone: site.contact.phone,
     sameAs: [
       site.social.twitter,
       site.social.linkedin,

@@ -52,7 +52,6 @@ export const site = {
 
   contact: {
     email: "support@noblevenmere-au.com",
-    phone: "+61 2 8000 0000",
   },
 
   social: {

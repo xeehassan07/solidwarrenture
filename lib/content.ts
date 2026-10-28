@@ -188,6 +188,22 @@ export const security = {
   ],
 } as const;
 
+export const fees = {
+  eyebrow: "Pricing",
+  title: "Fees, in plain English",
+  items: [
+    { label: "Account opening", value: "Free" },
+    { label: "Subscription fee", value: "$0" },
+    { label: "Minimum deposit", value: "A$250 (your capital, not a fee)" },
+    { label: "Spreads", value: "From 0.2 pips on major forex pairs" },
+    { label: "Commissions", value: "None" },
+    { label: "Withdrawal fee", value: "Free" },
+    { label: "Withdrawal time", value: "1 business day" },
+    { label: "Inactivity fee", value: "None" },
+  ],
+  note: "Every charge is shown before you confirm a trade. No hidden fees, ever.",
+} as const;
+
 export const comparison = {
   eyebrow: "Why Noble Venmere",
   title: "Different where it matters",
@@ -222,6 +238,22 @@ export const comparison = {
   ],
 } as const;
 
+export const rightForYou = {
+  eyebrow: "Who it's for",
+  title: "Is Noble Venmere right for you?",
+  goodTitle: "Noble Venmere is a good fit if you:",
+  goodItems: [
+    "Want market exposure without watching charts all day",
+    "Like the idea of automation, with manual trading as a fallback",
+    "Prefer a low A$250 start with no subscription fee",
+  ],
+  otherTitle: "You may prefer another option if you:",
+  otherItems: [
+    "Want personalised financial advice (we provide tools, not advice)",
+    "Expect a guaranteed return (no legitimate platform can offer one)",
+  ],
+} as const;
+
 export const reviews = {
   eyebrow: "What traders say",
   title: "Built for people, not just portfolios",
@@ -249,6 +281,11 @@ export const faqs: Faq[] = [
     question: "What is Noble Venmere?",
     answer:
       "Noble Venmere is an AI-powered automated trading platform that monitors live market data 24/7 across crypto, forex, stocks, commodities and indices, then either places trades for you or hands you the signals to trade manually.",
+  },
+  {
+    question: "Is Noble Venmere legit?",
+    answer:
+      "Yes - Noble Venmere is a genuine trading platform built on transparent, technology-based tools. We are not a get-rich-quick scheme, and we will never promise returns that no platform can honestly make. What we do offer is clear pricing, full control of your funds, and security you can verify.\n\nAs with any form of trading, there is risk - so read our Risk Disclosure and only trade money you can afford to lose.",
   },
   {
     question: "How does Noble Venmere work?",
@@ -296,6 +333,11 @@ export const faqs: Faq[] = [
       "Security includes 256-bit TLS encryption, two-factor authentication, segregated operational accounts, KYC identity verification and cold-storage custody for the majority of crypto assets.",
   },
   {
+    question: "Is Noble Venmere regulated?",
+    answer:
+      "Noble Venmere operates with institutional-grade security and a full compliance framework - KYC identity verification, segregated operational accounts, and regular third-party audits.\n\nNoble Venmere is not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. We are upfront about this because you deserve to know exactly where you stand before you deposit.",
+  },
+  {
     question: "Can I lose money with automated trading?",
     answer:
       "Yes. Automation removes the watching, not the risk. The platform follows the rules and limits you set, but markets move against every strategy sometimes, and you can lose some or all of your deposit. Set stop-loss and daily limits, and only trade money you can afford to lose.",
@@ -303,7 +345,7 @@ export const faqs: Faq[] = [
   {
     question: "How do I withdraw my funds?",
     answer:
-      "Request a withdrawal from your dashboard at any time. Withdrawals typically complete within 1-3 business days, and any applicable fees are shown before you confirm.",
+      "Request a withdrawal from your dashboard at any time. Withdrawals typically complete within 1 business day, and any applicable fees are shown before you confirm.",
   },
   {
     question: "Does Noble Venmere give financial advice?",
@@ -324,6 +366,11 @@ export const faqs: Faq[] = [
     question: "Can I trade on my mobile phone?",
     answer:
       "Yes. The platform is fully responsive and offers a mobile experience with push alerts and biometric login, so you can monitor and trade from any device.",
+  },
+  {
+    question: "Is Noble Venmere available in Australia?",
+    answer:
+      "Yes - Noble Venmere is built for Australian residents. You can open an account if you are 18 or older and complete identity verification (KYC).",
   },
 ] as const;
 
@@ -367,7 +414,7 @@ export const howItWorksPage = {
       points: [
         "Deposit by card, bank transfer or e-wallet.",
         "Your deposit is trading capital - not a fee.",
-        "The Starter account opens from an A$250 minimum deposit.",
+        "Your account opens from an A$250 minimum deposit.",
       ],
     },
     {
@@ -383,13 +430,13 @@ export const howItWorksPage = {
     },
     {
       title: "Monitor and withdraw",
-      time: "Withdrawals in 1–3 business days",
+      time: "Withdrawals in 1 business day",
       description:
         "Track live analytics and volatility alerts on a single dashboard, then request a withdrawal whenever you need your funds.",
       points: [
         "Follow live analytics, charts and AI signal alerts.",
         "Turn auto-trading on or off at any time.",
-        "Request withdrawals anytime - they typically complete in 1–3 business days.",
+        "Request withdrawals anytime - they typically complete in 1 business day.",
       ],
     },
   ],
@@ -417,7 +464,7 @@ export const howItWorksPage = {
     items: [
       "A government-issued ID for identity verification.",
       "An email address and a secure password.",
-      "A minimum deposit - from A$250 for the Starter account.",
+      "A minimum deposit - from A$250.",
       "A desktop or mobile browser to trade from anywhere.",
     ],
   },
@@ -431,7 +478,7 @@ export const howItWorksPage = {
       { label: "Identity verification", value: "Minutes to a few hours" },
       { label: "First deposit", value: "Instant to 1 business day" },
       { label: "First trade", value: "Same day, once funded" },
-      { label: "Withdrawals", value: "1–3 business days" },
+      { label: "Withdrawals", value: "1 business day" },
     ],
   },
   faqs: [
@@ -448,7 +495,7 @@ export const howItWorksPage = {
     {
       question: "What do I need to start trading?",
       answer:
-        "You need a government-issued ID for verification, an email address, a secure password and a minimum deposit - from A$250 for the Starter account. You can trade from any desktop or mobile browser.",
+        "You need a government-issued ID for verification, an email address, a secure password and a minimum deposit - from A$250. You can trade from any desktop or mobile browser.",
     },
     {
       question: "Can the AI trade for me automatically?",
@@ -463,7 +510,7 @@ export const howItWorksPage = {
     {
       question: "How do withdrawals work?",
       answer:
-        "Request a withdrawal from your dashboard at any time. Withdrawals typically complete within 1–3 business days, and any applicable fees are shown before you confirm.",
+        "Request a withdrawal from your dashboard at any time. Withdrawals typically complete within 1 business day, and any applicable fees are shown before you confirm.",
     },
   ],
 } as const;
@@ -487,7 +534,7 @@ export const reviewArticle = {
     label: "The short answer",
     headline: "A real platform, with honest limits",
     body:
-      "Noble Venmere is an AI-assisted trading platform for crypto, forex, stocks, commodities and indices. You complete KYC verification, deposit into your own account, set your own risk limits and choose auto or manual trading. It is not a guaranteed-profit scheme, and it never promises returns. What it is not is regulated everywhere - licensing depends on your country, so verify that part yourself before you deposit. In Australia, that means checking the ASIC register.",
+      "Noble Venmere is an AI-assisted trading platform for crypto, forex, stocks, commodities and indices. You complete KYC verification, deposit into your own account, set your own risk limits and choose auto or manual trading. It is not a guaranteed-profit scheme, and it never promises returns. It is also not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. We are upfront about this because you deserve to know exactly where you stand before you deposit.",
     facts: [
       "KYC identity verification on every account",
       "Two-factor authentication and 256-bit TLS encryption",
@@ -511,7 +558,7 @@ export const reviewArticle = {
       "Create and verify your account - about three minutes, fully online.",
       "Fund it by card, bank transfer or e-wallet. Your deposit is trading capital, not a fee.",
       "Trade manually or follow AI-assisted signals, with your own stop-loss and take-profit limits.",
-      "Monitor the dashboard and withdraw any time. Withdrawals usually land in 1-3 business days.",
+      "Monitor the dashboard and withdraw any time. Withdrawals usually land in 1 business day.",
     ],
   },
 
@@ -558,7 +605,7 @@ export const reviewArticle = {
     intro:
       "Being honest about what a platform can and cannot prove is what separates a real review from marketing.",
     items: [
-      "Check licensing with ASIC. In Australia, search the register of ASIC (the Australian Securities & Investments Commission) before you deposit. Regulation differs by jurisdiction, so check your own country's register too.",
+      "Understand the licensing. Noble Venmere is not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. Before depositing with any platform, confirm its licensing status on the official regulator register.",
       "Expect no guaranteed returns. No AI and no platform can promise profit. If someone does, that is the red flag - not the other way around.",
       "Trade only what you can afford to lose. Trading carries real risk, including losing some or all of your capital.",
     ],
@@ -603,7 +650,7 @@ export const reviewArticle = {
     ],
     cons: [
       "No platform can guarantee a profit, and Noble Venmere does not pretend otherwise.",
-      "Licensing differs by country, so you must verify your own jurisdiction.",
+      "Not licensed by ASIC - the investor protections of ASIC-regulated brokers do not apply.",
       "Trading carries real risk, including the possible loss of your capital.",
     ],
   },
@@ -611,19 +658,19 @@ export const reviewArticle = {
   finalVerdict: {
     title: "The verdict",
     body:
-      "Noble Venmere is a legitimate AI-assisted trading platform, not a scam. The things that make a platform trustworthy - identity checks, transparent pricing, human support, and you in control of your risk settings - are all present and checkable. The honest caveat is the same one that applies to every trading service: it is not a way to get rich without risk, and you should confirm licensing in your own country before you deposit - for Australians, that means checking the ASIC register. Trade only with money you can afford to lose.",
+      "Noble Venmere is a legitimate AI-assisted trading platform, not a scam. The things that make a platform trustworthy - identity checks, transparent pricing, human support, and you in control of your risk settings - are all present and checkable. The honest caveat is the same one that applies to every trading service: it is not a way to get rich without risk, and it is not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. Trade only with money you can afford to lose.",
   },
 
   faqs: [
     {
       question: "Is Noble Venmere a scam?",
       answer:
-        "No. Noble Venmere is a real, operating AI-assisted trading platform. You verify your identity, deposit into your own account, and set your own risk limits and choose auto or manual trading. It makes no guaranteed-profit claims. That said, 'legit' also depends on regulation where you live, so verify licensing in your country before you deposit.",
+        "No. Noble Venmere is a real, operating AI-assisted trading platform. You verify your identity, deposit into your own account, and set your own risk limits and choose auto or manual trading. It makes no guaranteed-profit claims. That said, it is not licensed by ASIC, so the protections of ASIC-regulated brokers do not apply - always confirm a platform's licensing before you deposit.",
     },
     {
       question: "Is Noble Venmere regulated?",
       answer:
-        "Noble Venmere follows security practices such as KYC checks, two-factor authentication and segregated operational accounts. Licensing and regulation differ by country, so check the register of the financial regulator in your own jurisdiction. In Australia, that regulator is ASIC (the Australian Securities & Investments Commission). No licence removes the risk of trading.",
+        "Noble Venmere follows security practices such as KYC checks, two-factor authentication and segregated operational accounts. It is not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. No licence removes the risk of trading, and you should only deposit money you can afford to lose.",
     },
     {
       question: "Is Noble Venmere available in Australia?",
@@ -643,7 +690,7 @@ export const reviewArticle = {
     {
       question: "What should I verify before I deposit?",
       answer:
-        "Confirm the platform is registered with the regulator in your country (for Australians, that is ASIC), read the fees and risk disclosure in full, start small, and never deposit money you cannot afford to lose. You can open a Noble Venmere account to inspect the platform before committing.",
+        "Know that Noble Venmere is not licensed by ASIC, read the fees and risk disclosure in full, start small, and never deposit money you cannot afford to lose. You can open a Noble Venmere account to inspect the platform before committing.",
     },
   ],
 } as const;
@@ -828,7 +875,7 @@ export const productPage = {
       {
         name: "Stocks",
         symbol: "▲",
-        text: "Global equities and CFDs on leading exchanges, streamed to your dashboard.",
+        text: "Global stocks and CFDs on leading exchanges, streamed to your dashboard.",
       },
       {
         name: "Commodities",
@@ -1201,7 +1248,7 @@ export const contactPage = {
     emailLabel: "Email",
     hoursLabel: "Support hours",
     hours: "24/7",
-    responseNote: "We usually reply within one business day.",
+    responseNote: "We usually reply within a few hours, day or night.",
   },
   form: {
     heading: "Send us a message",
