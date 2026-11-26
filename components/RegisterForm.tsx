@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { registerPage } from "@/lib/content";
+import { countries } from "@/lib/countries";
 import CountrySelect from "./CountrySelect";
 
 const LEAD_ENDPOINT = "/api/lead";
@@ -139,11 +140,19 @@ export default function RegisterForm() {
     setResultMessage("");
 
     const data = new FormData(event.currentTarget);
+
+    const countryCode = String(data.get("country_code") ?? "").toUpperCase();
+    const dial = countries.find((c) => c.code === countryCode)?.dial ?? "";
+    const rawPhone = String(data.get("phone") ?? "").trim();
+    const phone = rawPhone.startsWith("+")
+      ? rawPhone
+      : `${dial}${rawPhone.replace(/^0+/, "")}`;
+
     const payload = {
       firstName: String(data.get("first_name") ?? ""),
       lastName: String(data.get("last_name") ?? ""),
       email: String(data.get("email") ?? ""),
-      phone: String(data.get("phone") ?? ""),
+      phone,
     };
 
     try {
