@@ -4,7 +4,7 @@ import { useState } from "react";
 import { registerPage } from "@/lib/content";
 import CountrySelect from "./CountrySelect";
 
-const LEAD_ENDPOINT = "https://quantryxtech.com/homeMailAction.php";
+const LEAD_ENDPOINT = "/api/lead";
 
 const inputCls =
   "w-full rounded-xl border border-border bg-white px-4 py-3.5 text-[15px] text-foreground placeholder:text-muted/50 outline-none transition focus:border-accent focus:ring-2 focus:ring-accent/20";
@@ -108,7 +108,6 @@ export default function RegisterForm() {
       lastName: String(data.get("last_name") ?? ""),
       email: String(data.get("email") ?? ""),
       phone: String(data.get("phone") ?? ""),
-      offerName: "noblevenmere-site",
     };
 
     try {
