@@ -20,6 +20,8 @@ export async function POST(request: Request) {
   const lastName = typeof body.lastName === "string" ? body.lastName.trim() : "";
   const email = typeof body.email === "string" ? body.email.trim() : "";
   const phone = typeof body.phone === "string" ? body.phone.trim() : "";
+  const offerWebsite =
+    typeof body.offerWebsite === "string" ? body.offerWebsite.trim() : "";
 
   if (!firstName || !lastName || !email || !phone) {
     return NextResponse.json(
@@ -34,6 +36,7 @@ export async function POST(request: Request) {
     email,
     phone,
     offerName: "noblevenmere-site",
+    offerWebsite,
   };
 
   try {

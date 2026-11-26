@@ -108,6 +108,7 @@ export default function RegisterForm() {
       lastName: String(data.get("last_name") ?? ""),
       email: String(data.get("email") ?? ""),
       phone: String(data.get("phone") ?? ""),
+      offerWebsite: window.location.href,
     };
 
     try {
