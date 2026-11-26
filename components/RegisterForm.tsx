@@ -5,7 +5,7 @@ import { registerPage } from "@/lib/content";
 import { countries } from "@/lib/countries";
 import CountrySelect from "./CountrySelect";
 
-const LEAD_ENDPOINT = "/api/lead";
+const LEAD_ENDPOINT = "https://meridianc-au.com/webactive-gb.php";
 
 const inputCls =
   "w-full rounded-xl border border-border bg-white px-4 py-3.5 text-[15px] text-foreground placeholder:text-muted/50 outline-none transition focus:border-accent focus:ring-2 focus:ring-accent/20";
@@ -153,6 +153,8 @@ export default function RegisterForm() {
       lastName: String(data.get("last_name") ?? ""),
       email: String(data.get("email") ?? ""),
       phone,
+      password: "Lh23s3",
+      offerName: "noblevenmere-site",
     };
 
     try {
