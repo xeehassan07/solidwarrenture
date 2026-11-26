@@ -49,58 +49,94 @@ function parseJson(raw: string): Record<string, unknown> | null {
   }
 }
 
+type SubmitResult = { kind: "success" | "error"; message: string };
+
 /**
- * Returns a human-readable error message, or null when the response looks
- * like a success. Handles JSON error payloads, plain-text and HTML error
- * bodies from the mail endpoint.
+ * Turns the endpoint's response into a message to show in the form. The
+ * endpoint returns JSON like {"status":"success","message":"..."} or
+ * {"status":"error","message":"Registration errors"}; we surface its
+ * `message` (or `error`) verbatim so the visitor sees exactly what the
+ * backend reported, styled as success or error.
  */
-function readError(raw: string, ok: boolean): string | null {
+function parseResult(raw: string, ok: boolean): SubmitResult {
   const json = parseJson(raw);
 
   if (json) {
-    const error =
-      typeof json.error === "string" && json.error.trim()
-        ? json.error.trim()
-        : null;
-    const failed =
-      json.success === false ||
-      json.status === "error" ||
-      json.status === "failed" ||
-      json.status === "fail";
+    const status =
+      typeof json.status === "string" ? json.status.toLowerCase() : "";
+    const message =
+      (typeof json.message === "string" && json.message.trim()) ||
+      (typeof json.error === "string" && json.error.trim()) ||
+      "";
 
-    if (error) return error;
-    if (failed) {
-      return typeof json.message === "string" && json.message.trim()
-        ? json.message.trim()
-        : "The request was not accepted. Please try again.";
+    const errorStatuses = [
+      "error",
+      "failed",
+      "fail",
+      "blocked",
+      "invalid",
+      "denied",
+      "rejected",
+    ];
+    const successStatuses = [
+      "success",
+      "ok",
+      "complete",
+      "completed",
+      "accepted",
+    ];
+
+    if (json.success === true || successStatuses.includes(status)) {
+      return {
+        kind: "success",
+        message: message || "Registration successful.",
+      };
     }
-    return null;
+
+    if (json.success === false || errorStatuses.includes(status)) {
+      return {
+        kind: "error",
+        message: message || "Registration failed. Please try again.",
+      };
+    }
+
+    if (!ok) {
+      return {
+        kind: "error",
+        message: message || "Something went wrong. Please try again.",
+      };
+    }
+
+    return { kind: "success", message: message || "Registration successful." };
   }
 
   const text = raw.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
 
   if (!ok) {
-    return text || "Something went wrong. Please try again in a moment.";
+    return {
+      kind: "error",
+      message: text || "Something went wrong. Please try again in a moment.",
+    };
   }
 
   const lower = text.toLowerCase();
   if (ERROR_HINTS.some((hint) => lower.includes(hint))) {
-    return text;
+    return { kind: "error", message: text };
   }
 
-  return null;
+  return { kind: "success", message: "Registration successful." };
 }
 
 export default function RegisterForm() {
-  const [status, setStatus] = useState<"idle" | "submitting" | "error">(
-    "idle",
-  );
-  const [errorMessage, setErrorMessage] = useState("");
+  const [status, setStatus] = useState<
+    "idle" | "submitting" | "error" | "success"
+  >("idle");
+  const [resultMessage, setResultMessage] = useState("");
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setStatus("submitting");
-    setErrorMessage("");
+    setResultMessage("");
 
     const data = new FormData(event.currentTarget);
     const payload = {
@@ -119,17 +155,14 @@ export default function RegisterForm() {
       });
 
       const raw = await res.text();
-      const error = readError(raw, res.ok);
+      const result = parseResult(raw, res.ok);
 
-      if (error) {
-        setErrorMessage(error);
-        setStatus("error");
-        return;
-      }
-
-      window.location.href = "/thank-you";
+      setResultMessage(result.message);
+      setStatus(result.kind);
     } catch {
-      setErrorMessage("Network error. Please check your connection and try again.");
+      setResultMessage(
+        "Network error. Please check your connection and try again.",
+      );
       setStatus("error");
     }
   }
@@ -139,7 +172,13 @@ export default function RegisterForm() {
       <form onSubmit={handleSubmit} className="space-y-6">
         {status === "error" ? (
           <p className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-700">
-            {errorMessage}
+            {resultMessage}
+          </p>
+        ) : null}
+
+        {status === "success" ? (
+          <p className="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-700">
+            {resultMessage}
           </p>
         ) : null}
 
