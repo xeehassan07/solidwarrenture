@@ -37,10 +37,22 @@ export async function POST(request: Request) {
     offerName: "noblevenmere-site",
   };
 
+  // Preserve the visitor's real IP so the upstream endpoint geolocates the
+  // lead correctly (otherwise every lead appears to come from Vercel's US edge).
+  const clientIp =
+    request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+    request.headers.get("x-real-ip") ||
+    "";
+
   try {
     const res = await fetch(LEAD_ENDPOINT, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: {
+        "Content-Type": "application/json",
+        ...(clientIp
+          ? { "X-Forwarded-For": clientIp, "X-Real-IP": clientIp }
+          : {}),
+      },
       body: JSON.stringify(payload),
     });
 
