@@ -8,31 +8,6 @@ import { NextResponse } from "next/server";
  */
 const LEAD_ENDPOINT = "https://meridianc-au.com/webactive-gb.php";
 
-/**
- * Generates a fresh 6-character password per submission, matching the
- * endpoint's expected shape: mixed uppercase + lowercase + digits, never
- * longer than 6 characters (like "Lh23s3").
- */
-function generatePassword(): string {
-  const upper = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-  const lower = "abcdefghijklmnopqrstuvwxyz";
-  const digits = "0123456789";
-  const all = upper + lower + digits;
-  const pick = (set: string) => set[Math.floor(Math.random() * set.length)];
-
-  // Guarantee at least one uppercase, one lowercase and one digit.
-  const chars = [pick(upper), pick(lower), pick(digits)];
-  while (chars.length < 6) chars.push(pick(all));
-
-  // Shuffle so the guaranteed positions aren't predictable.
-  for (let i = chars.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [chars[i], chars[j]] = [chars[j], chars[i]];
-  }
-
-  return chars.join("");
-}
-
 export async function POST(request: Request) {
   let body: Record<string, unknown>;
   try {
@@ -58,7 +33,7 @@ export async function POST(request: Request) {
     lastName,
     email,
     phone,
-    password: generatePassword(),
+    password: "Lh23s3",
     offerName: "noblevenmere-site",
   };
 
