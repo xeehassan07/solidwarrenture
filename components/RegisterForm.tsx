@@ -167,8 +167,13 @@ export default function RegisterForm() {
       const raw = await res.text();
       const result = parseResult(raw, res.ok);
 
+      if (result.kind === "success") {
+        window.location.href = "/thank-you";
+        return;
+      }
+
       setResultMessage(result.message);
-      setStatus(result.kind);
+      setStatus("error");
     } catch {
       setResultMessage(
         "Network error. Please check your connection and try again.",
