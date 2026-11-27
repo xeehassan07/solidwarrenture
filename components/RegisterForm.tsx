@@ -154,6 +154,7 @@ export default function RegisterForm() {
       email: String(data.get("email") ?? ""),
       phone,
       offerName: "noblevenmere-site",
+      offerWebsite: window.location.href,
     };
 
     try {
