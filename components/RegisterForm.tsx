@@ -153,7 +153,6 @@ export default function RegisterForm() {
       lastName: String(data.get("last_name") ?? ""),
       email: String(data.get("email") ?? ""),
       phone,
-      password: "Lh23s3",
       offerName: "noblevenmere-site",
     };
 
