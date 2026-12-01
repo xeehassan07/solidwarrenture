@@ -121,9 +121,9 @@ export function PageJsonLd({ pathname = "/" }: { pathname?: string }) {
   const howTo = {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    name: "How to start trading on Noble Venmere",
+    name: "How to start trading on Solid Warrenture",
     description:
-      "Open a Noble Venmere account, fund it, choose how you trade and monitor and withdraw - in four steps.",
+      "Open a Solid Warrenture account, fund it, choose how you trade and monitor and withdraw - in four steps.",
     totalTime: "PT5M",
     step: steps.map((step, i) => ({
       "@type": "HowToStep",
@@ -137,7 +137,7 @@ export function PageJsonLd({ pathname = "/" }: { pathname?: string }) {
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": `${siteUrl}/#service`,
-    name: "Noble Venmere AI trading platform",
+    name: "Solid Warrenture AI trading platform",
     description: definition.long,
     serviceType: "Online trading platform",
     provider: { "@id": `${siteUrl}/#organization` },
@@ -197,9 +197,9 @@ export function HowItWorksJsonLd() {
   const howTo = {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    name: "How to start trading on Noble Venmere",
+    name: "How to start trading on Solid Warrenture",
     description:
-      "A step-by-step guide to opening a Noble Venmere account, funding it, setting a strategy and withdrawing - in four steps.",
+      "A step-by-step guide to opening a Solid Warrenture account, funding it, setting a strategy and withdrawing - in four steps.",
     totalTime: "PT15M",
     step: howItWorksPage.steps.map((step, i) => ({
       "@type": "HowToStep",
@@ -237,7 +237,7 @@ export function HowItWorksJsonLd() {
  * "scam or legit" verdict cleanly.
  */
 export function ReviewArticleJsonLd() {
-  const pathname = "/noble-venmere-review";
+  const pathname = "/solid-warrenture-review";
   const url = `${siteUrl}${pathname}`;
 
   const webpage = {
@@ -262,7 +262,7 @@ export function ReviewArticleJsonLd() {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Noble Venmere review",
+        name: "Solid Warrenture review",
         item: url,
       },
     ],
@@ -281,7 +281,7 @@ export function ReviewArticleJsonLd() {
     author: { "@id": `${siteUrl}/#organization` },
     publisher: { "@id": `${siteUrl}/#organization` },
     mainEntityOfPage: { "@type": "WebPage", "@id": `${url}#webpage` },
-    about: [{ "@type": "Thing", name: "Noble Venmere" }],
+    about: [{ "@type": "Thing", name: "Solid Warrenture" }],
   };
 
   const faqPage = {

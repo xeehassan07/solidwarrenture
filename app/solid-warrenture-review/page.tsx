@@ -11,12 +11,12 @@ import { Container, SectionHeading } from "@/components/ui";
 export const metadata: Metadata = {
   title: { absolute: reviewArticle.meta.title },
   description: reviewArticle.meta.description,
-  alternates: { canonical: "/noble-venmere-review" },
+  alternates: { canonical: "/solid-warrenture-review" },
   openGraph: {
     ...openGraphImage,
     title: reviewArticle.meta.title,
     description: reviewArticle.meta.description,
-    url: "/noble-venmere-review",
+    url: "/solid-warrenture-review",
     type: "article",
     publishedTime: reviewArticle.meta.datePublished,
     modifiedTime: reviewArticle.meta.dateModified,
@@ -62,7 +62,7 @@ function Cross() {
   );
 }
 
-export default function NobleVenmereReviewPage() {
+export default function SolidWarrentureReviewPage() {
   const page = reviewArticle;
   const published = new Date(
     page.meta.dateModified + "T00:00:00Z",
@@ -83,7 +83,7 @@ export default function NobleVenmereReviewPage() {
           <PageHero
             breadcrumb={[
               { label: "Home", href: "/" },
-              { label: "Noble Venmere review" },
+              { label: "Solid Warrenture review" },
             ]}
             eyebrow={page.eyebrow}
             title={page.h1}

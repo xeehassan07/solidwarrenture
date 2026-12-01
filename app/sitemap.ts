@@ -10,7 +10,7 @@ const pages = [
   { url: "", date: "2026-10-28" },
   { url: "/product", date: "2026-10-22" },
   { url: "/how-it-works", date: "2026-10-22" },
-  { url: "/noble-venmere-review", date: "2026-10-21" },
+  { url: "/solid-warrenture-review", date: "2026-10-21" },
   { url: "/about", date: "2026-10-22" },
   { url: "/contact", date: "2026-10-22" },
   { url: "/register", date: "2026-10-01" },

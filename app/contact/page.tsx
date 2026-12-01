@@ -125,7 +125,7 @@ export default function ContactPage() {
 
                 <div className="mt-8 rounded-2xl border border-border bg-surface-2 p-5 lg:mt-auto">
                   <p className="text-sm leading-relaxed text-muted">
-                    Noble Venmere provides technology and information tools
+                    Solid Warrenture provides technology and information tools
                     only. For anything related to your trading or finances,
                     please seek independent professional advice.
                   </p>

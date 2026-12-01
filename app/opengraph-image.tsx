@@ -34,7 +34,7 @@ export default function OpenGraphImage() {
               width: "64px",
               height: "64px",
               borderRadius: "16px",
-              background: "#7c3aed",
+              background: "#2563eb",
               color: "#ffffff",
               display: "flex",
               alignItems: "center",
@@ -46,7 +46,7 @@ export default function OpenGraphImage() {
             N
           </div>
           <div style={{ color: "#17141f", fontSize: "28px", fontWeight: 600 }}>
-            Noble Venmere
+            Solid Warrenture
           </div>
         </div>
 
@@ -63,7 +63,7 @@ export default function OpenGraphImage() {
           }}
         >
           <span>AI-powered automated trading</span>
-          <span style={{ color: "#7c3aed" }}>without reading charts all day</span>
+          <span style={{ color: "#2563eb" }}>without reading charts all day</span>
         </div>
 
         <div

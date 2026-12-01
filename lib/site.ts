@@ -11,20 +11,20 @@
 
 export const site = {
   /** Canonical production origin. Set NEXT_PUBLIC_SITE_URL in production. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://noblevenmere-au.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://solidwarrenture-au.com",
 
-  /** Brand name - keep the exact keyword "Noble Venmere" here. */
-  name: "Noble Venmere",
-  legalName: "Noble Venmere Pty Ltd",
+  /** Brand name - keep the exact keyword "Solid Warrenture" here. */
+  name: "Solid Warrenture",
+  legalName: "Solid Warrenture Pty Ltd",
   tagline: "AI trading platform for Australia",
 
   description:
-    "Noble Venmere is an AI trading platform for Australia. Auto-trade or follow AI signals on crypto, forex, stocks and more. A$250 minimum, no subscription fee.",
+    "Solid Warrenture is an AI trading platform for Australia. Auto-trade or follow AI signals on crypto, forex, stocks and more. A$250 minimum, no subscription fee.",
 
   /** Primary keyword + related terms for metadata and semantic markup. */
   keywords: [
-    "Noble Venmere",
-    "Noble Venmere Australia",
+    "Solid Warrenture",
+    "Solid Warrenture Australia",
     "AI trading platform Australia",
     "automated trading Australia",
     "automated trading platform",
@@ -51,14 +51,14 @@ export const site = {
   locale: "en_AU",
 
   contact: {
-    email: "support@noblevenmere-au.com",
+    email: "support@solidwarrenture-au.com",
   },
 
   social: {
-    twitter: "https://twitter.com/noblevenmere",
-    linkedin: "https://linkedin.com/company/noble-venmere",
-    facebook: "https://facebook.com/noblevenmere",
-    telegram: "https://t.me/noblevenmere",
+    twitter: "https://twitter.com/solidwarrenture",
+    linkedin: "https://linkedin.com/company/solid-warrenture",
+    facebook: "https://facebook.com/solidwarrenture",
+    telegram: "https://t.me/solidwarrenture",
   },
 
   /** The year shown in the footer copyright. */

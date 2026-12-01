@@ -14,11 +14,11 @@
 export type Faq = { question: string; answer: string };
 export type Step = { title: string; description: string };
 
-/** The definitional answer engines quote for "What is Noble Venmere?". */
+/** The definitional answer engines quote for "What is Solid Warrenture?". */
 export const definition = {
   short:
-    "Noble Venmere is an AI-powered automated trading platform for Australian traders that monitors live market data 24/7 across crypto, forex, stocks, commodities and indices, and either places trades for you or hands you the signals to trade manually.",
-  long: "Noble Venmere is an AI-powered automated trading platform built for Australian traders who want market exposure without reading charts all day. The system monitors live market data around the clock across crypto, forex, stocks, commodities and indices, then either places trades automatically on your behalf or hands you the signals to trade manually. Accounts open with a minimum deposit of A$250 and no subscription fee, you keep full control of your account, and you can withdraw at any time. Noble Venmere provides technology and information tools only; it does not give personal financial advice.",
+    "Solid Warrenture is an AI-powered automated trading platform for Australian traders that monitors live market data 24/7 across crypto, forex, stocks, commodities and indices, and either places trades for you or hands you the signals to trade manually.",
+  long: "Solid Warrenture is an AI-powered automated trading platform built for Australian traders who want market exposure without reading charts all day. The system monitors live market data around the clock across crypto, forex, stocks, commodities and indices, then either places trades automatically on your behalf or hands you the signals to trade manually. Accounts open with a minimum deposit of A$250 and no subscription fee, you keep full control of your account, and you can withdraw at any time. Solid Warrenture provides technology and information tools only; it does not give personal financial advice.",
 } as const;
 
 export const nav = {
@@ -26,7 +26,7 @@ export const nav = {
     { label: "Home", href: "/" },
     { label: "Product", href: "/product" },
     { label: "How it works", href: "/how-it-works" },
-    { label: "Review", href: "/noble-venmere-review" },
+    { label: "Review", href: "/solid-warrenture-review" },
     { label: "About", href: "/about" },
     { label: "Contact", href: "/contact" },
   ],
@@ -35,9 +35,9 @@ export const nav = {
 
 export const hero = {
   eyebrow: "AI trading platform for Australia",
-  h1: "Noble Venmere: The AI-Powered Automated Trading Platform for Australia",
+  h1: "Solid Warrenture: The AI-Powered Automated Trading Platform for Australia",
   lead:
-    "You don't have to watch charts all day. Noble Venmere monitors live market data around the clock, then either places trades for you or hands you the signals to trade manually.",
+    "You don't have to watch charts all day. Solid Warrenture monitors live market data around the clock, then either places trades for you or hands you the signals to trade manually.",
   sub:
     "Open an account from A$250 with no subscription fee. Trade crypto, forex, stocks, commodities and indices from one place - built for Australian traders, with full control and withdrawals anytime.",
   primaryCta: { label: "Start trading", href: "/register" },
@@ -58,7 +58,7 @@ export const stats = [
 ] as const;
 
 export const whatIs = {
-  eyebrow: "What is Noble Venmere?",
+  eyebrow: "What is Solid Warrenture?",
   title: "Market exposure without reading charts all day",
   body: definition.long,
   points: [
@@ -76,7 +76,7 @@ export const whatIs = {
     },
     {
       title: "Tools, not advice",
-      text: "Noble Venmere provides technology and information tools only. It does not give personal financial advice, and every decision stays yours.",
+      text: "Solid Warrenture provides technology and information tools only. It does not give personal financial advice, and every decision stays yours.",
     },
   ],
 } as const;
@@ -121,7 +121,7 @@ export const markets = {
 export const features = {
   eyebrow: "Platform features",
   title: "Trade your way, automatically or by hand",
-  body: "Noble Venmere gives you two ways to trade - let the platform place trades for you, or follow the signals yourself. Either way, you stay in control.",
+  body: "Solid Warrenture gives you two ways to trade - let the platform place trades for you, or follow the signals yourself. Either way, you stay in control.",
   items: [
     {
       title: "Set it once, let it trade",
@@ -150,7 +150,7 @@ export const features = {
     },
     {
       title: "Tools, not advice",
-      text: "Noble Venmere provides technology and information tools only. It does not give personal financial advice.",
+      text: "Solid Warrenture provides technology and information tools only. It does not give personal financial advice.",
       icon: "device",
     },
   ],
@@ -205,10 +205,10 @@ export const fees = {
 } as const;
 
 export const comparison = {
-  eyebrow: "Why Noble Venmere",
+  eyebrow: "Why Solid Warrenture",
   title: "Different where it matters",
-  body: "Most trading platforms bury their fees and push beginners into risk they don't understand. Noble Venmere leans the other way - automated trading you can switch on or off, no subscription fee, and you in control of every decision.",
-  columns: ["Noble Venmere", "Traditional brokers", "Manual trading"],
+  body: "Most trading platforms bury their fees and push beginners into risk they don't understand. Solid Warrenture leans the other way - automated trading you can switch on or off, no subscription fee, and you in control of every decision.",
+  columns: ["Solid Warrenture", "Traditional brokers", "Manual trading"],
   rows: [
     {
       label: "Automated trading",
@@ -240,8 +240,8 @@ export const comparison = {
 
 export const rightForYou = {
   eyebrow: "Who it's for",
-  title: "Is Noble Venmere right for you?",
-  goodTitle: "Noble Venmere is a good fit if you:",
+  title: "Is Solid Warrenture right for you?",
+  goodTitle: "Solid Warrenture is a good fit if you:",
   goodItems: [
     "Want market exposure without watching charts all day",
     "Like the idea of automation, with manual trading as a fallback",
@@ -278,32 +278,32 @@ export const reviews = {
 
 export const faqs: Faq[] = [
   {
-    question: "What is Noble Venmere?",
+    question: "What is Solid Warrenture?",
     answer:
-      "Noble Venmere is an AI-powered automated trading platform that monitors live market data 24/7 across crypto, forex, stocks, commodities and indices, then either places trades for you or hands you the signals to trade manually.",
+      "Solid Warrenture is an AI-powered automated trading platform that monitors live market data 24/7 across crypto, forex, stocks, commodities and indices, then either places trades for you or hands you the signals to trade manually.",
   },
   {
-    question: "Is Noble Venmere legit?",
+    question: "Is Solid Warrenture legit?",
     answer:
-      "Yes - Noble Venmere is a genuine trading platform built on transparent, technology-based tools. We are not a get-rich-quick scheme, and we will never promise returns that no platform can honestly make. What we do offer is clear pricing, full control of your funds, and security you can verify.\n\nAs with any form of trading, there is risk - so read our Risk Disclosure and only trade money you can afford to lose.",
+      "Yes - Solid Warrenture is a genuine trading platform built on transparent, technology-based tools. We are not a get-rich-quick scheme, and we will never promise returns that no platform can honestly make. What we do offer is clear pricing, full control of your funds, and security you can verify.\n\nAs with any form of trading, there is risk - so read our Risk Disclosure and only trade money you can afford to lose.",
   },
   {
-    question: "Is Noble Venmere regulated?",
+    question: "Is Solid Warrenture regulated?",
     answer:
-      "Noble Venmere operates with institutional-grade security and a full compliance framework - KYC identity verification, segregated operational accounts, and regular third-party audits.\n\nNoble Venmere is not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. We are upfront about this because you deserve to know exactly where you stand before you deposit.",
+      "Solid Warrenture operates with institutional-grade security and a full compliance framework - KYC identity verification, segregated operational accounts, and regular third-party audits.\n\nSolid Warrenture is not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. We are upfront about this because you deserve to know exactly where you stand before you deposit.",
   },
   {
-    question: "How does Noble Venmere work?",
+    question: "How does Solid Warrenture work?",
     answer:
       "You create an account, fund it with an A$250 minimum deposit, then choose how you want to trade. Switch on auto-trading to let the platform place trades on your behalf, or trade manually with AI signals. You keep control of your account and can withdraw at any time.",
   },
   {
-    question: "Can Noble Venmere trade automatically, or can I trade manually?",
+    question: "Can Solid Warrenture trade automatically, or can I trade manually?",
     answer:
-      "Both. In auto-trading mode the platform places trades on your behalf, following the rules and risk limits you set. Or trade manually - Noble Venmere hands you machine-learning signals that flag setups in real time, so you place your own trades. You decide, and you can switch modes any time.",
+      "Both. In auto-trading mode the platform places trades on your behalf, following the rules and risk limits you set. Or trade manually - Solid Warrenture hands you machine-learning signals that flag setups in real time, so you place your own trades. You decide, and you can switch modes any time.",
   },
   {
-    question: "Which markets can I trade on Noble Venmere?",
+    question: "Which markets can I trade on Solid Warrenture?",
     answer:
       "You can trade five asset classes from one account: cryptocurrency, forex, stocks, commodities and indices - with real-time pricing and one-tap execution on each instrument.",
   },
@@ -313,7 +313,7 @@ export const faqs: Faq[] = [
       "Accounts open with a minimum deposit of A$250, which stays your trading capital - not a fee. There is no subscription fee, no commissions, no withdrawal fees and no inactivity fees. Spreads start from 0.2 pips, and every charge is shown before you confirm a trade.",
   },
   {
-    question: "Is Noble Venmere safe?",
+    question: "Is Solid Warrenture safe?",
     answer:
       "Security includes 256-bit TLS encryption, two-factor authentication, segregated operational accounts, KYC identity verification and cold-storage custody for the majority of crypto assets.",
   },
@@ -328,14 +328,14 @@ export const cta = {
 
 export const howItWorksPage = {
   meta: {
-    title: "How Noble Venmere Works: Start Trading in 4 Steps",
+    title: "How Solid Warrenture Works: Start Trading in 4 Steps",
     description:
-      "How Noble Venmere works in four steps: open an account, fund it, set a strategy, and trade crypto, forex, stocks, commodities and indices with AI assistance.",
+      "How Solid Warrenture works in four steps: open an account, fund it, set a strategy, and trade crypto, forex, stocks, commodities and indices with AI assistance.",
   },
   eyebrow: "Step-by-step guide",
-  h1: "How Noble Venmere works",
+  h1: "How Solid Warrenture works",
   lead:
-    "Noble Venmere works in four simple steps: create and verify your account, fund it, set a trading strategy, then monitor and withdraw. AI market signals help you spot opportunities - but you choose whether the platform trades for you or you trade the signals yourself and stay in control of your capital.",
+    "Solid Warrenture works in four simple steps: create and verify your account, fund it, set a trading strategy, then monitor and withdraw. AI market signals help you spot opportunities - but you choose whether the platform trades for you or you trade the signals yourself and stay in control of your capital.",
   sub:
     "From sign-up to your first withdrawal, the process stays simple and transparent - no finance degree required.",
   primaryCta: { label: "Open your account", href: "/register" },
@@ -389,7 +389,7 @@ export const howItWorksPage = {
     eyebrow: "Choose how you trade",
     title: "Manual or AI-assisted - your call",
     body:
-      "Noble Venmere adapts to your experience level. Start manually and switch on AI assistance whenever you like.",
+      "Solid Warrenture adapts to your experience level. Start manually and switch on AI assistance whenever you like.",
     items: [
       {
         title: "Manual trading",
@@ -428,7 +428,7 @@ export const howItWorksPage = {
   },
   faqs: [
     {
-      question: "How does Noble Venmere work?",
+      question: "How does Solid Warrenture work?",
       answer:
         "You create and verify an account, fund it, set a strategy - manually or with AI-assisted signals - then monitor performance and withdraw at any time. The AI surfaces opportunities, but you can let the platform trade for you or trade manually.",
     },
@@ -462,24 +462,24 @@ export const howItWorksPage = {
 
 export const reviewArticle = {
   meta: {
-    title: "Noble Venmere Review 2026: Fees, Safety & What to Check",
+    title: "Solid Warrenture Review 2026: Fees, Safety & What to Check",
     description:
-      "Noble Venmere review 2026: how it works, fees, A$250 minimum, security checks and what to verify before you deposit.",
+      "Solid Warrenture review 2026: how it works, fees, A$250 minimum, security checks and what to verify before you deposit.",
     datePublished: "2026-09-10",
     dateModified: "2026-10-21",
   },
   eyebrow: "2026 review",
-  h1: "Noble Venmere review 2026: is it scam or legit?",
+  h1: "Solid Warrenture review 2026: is it scam or legit?",
   lead:
-    "No, Noble Venmere is not a scam - it is a real AI-assisted trading platform. But 'legit' deserves specifics, not hype, so this review walks through exactly what you can check, what the platform actually does, and where you should still do your own homework.",
+    "No, Solid Warrenture is not a scam - it is a real AI-assisted trading platform. But 'legit' deserves specifics, not hype, so this review walks through exactly what you can check, what the platform actually does, and where you should still do your own homework.",
   disclosure:
-    "Published by Noble Venmere. This is the platform's own straight answer to the 'scam or legit?' question, written so you can verify every claim yourself instead of taking our word for it.",
+    "Published by Solid Warrenture. This is the platform's own straight answer to the 'scam or legit?' question, written so you can verify every claim yourself instead of taking our word for it.",
 
   verdict: {
     label: "The short answer",
     headline: "A real platform, with honest limits",
     body:
-      "Noble Venmere is an AI-assisted trading platform for crypto, forex, stocks, commodities and indices. You complete KYC verification, deposit into your own account, set your own risk limits and choose auto or manual trading. It is not a guaranteed-profit scheme, and it never promises returns. It is also not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. We are upfront about this because you deserve to know exactly where you stand before you deposit.",
+      "Solid Warrenture is an AI-assisted trading platform for crypto, forex, stocks, commodities and indices. You complete KYC verification, deposit into your own account, set your own risk limits and choose auto or manual trading. It is not a guaranteed-profit scheme, and it never promises returns. It is also not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. We are upfront about this because you deserve to know exactly where you stand before you deposit.",
     facts: [
       "KYC identity verification on every account",
       "Two-factor authentication and 256-bit TLS encryption",
@@ -490,9 +490,9 @@ export const reviewArticle = {
   },
 
   whatIs: {
-    title: "What is Noble Venmere?",
+    title: "What is Solid Warrenture?",
     body:
-      "Noble Venmere is an AI-assisted multi-market trading platform built for Australian traders. One account gives you cryptocurrency, forex, stocks, commodities and indices, with machine-learning signals that flag opportunities while you keep control of every order. Deposits and balances are in Australian dollars (A$), and there is no subscription fee.",
+      "Solid Warrenture is an AI-assisted multi-market trading platform built for Australian traders. One account gives you cryptocurrency, forex, stocks, commodities and indices, with machine-learning signals that flag opportunities while you keep control of every order. Deposits and balances are in Australian dollars (A$), and there is no subscription fee.",
   },
 
   howItWorks: {
@@ -508,9 +508,9 @@ export const reviewArticle = {
   },
 
   legitimacy: {
-    title: "Is Noble Venmere a scam?",
+    title: "Is Solid Warrenture a scam?",
     body:
-      "The honest answer is no, based on what is verifiable. Scams tend to share a pattern - pressure to deposit more, promises of guaranteed returns, no way to withdraw, anonymous operators. Noble Venmere works the other way: it asks you to verify who you are, shows fees before you commit, keeps withdrawals in your control and never promises profit. Here is the split between what you can check and what you should still confirm.",
+      "The honest answer is no, based on what is verifiable. Scams tend to share a pattern - pressure to deposit more, promises of guaranteed returns, no way to withdraw, anonymous operators. Solid Warrenture works the other way: it asks you to verify who you are, shows fees before you commit, keeps withdrawals in your control and never promises profit. Here is the split between what you can check and what you should still confirm.",
   },
 
   signals: {
@@ -550,7 +550,7 @@ export const reviewArticle = {
     intro:
       "Being honest about what a platform can and cannot prove is what separates a real review from marketing.",
     items: [
-      "Understand the licensing. Noble Venmere is not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. Before depositing with any platform, confirm its licensing status on the official regulator register.",
+      "Understand the licensing. Solid Warrenture is not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. Before depositing with any platform, confirm its licensing status on the official regulator register.",
       "Expect no guaranteed returns. No AI and no platform can promise profit. If someone does, that is the red flag - not the other way around.",
       "Trade only what you can afford to lose. Trading carries real risk, including losing some or all of your capital.",
     ],
@@ -559,11 +559,11 @@ export const reviewArticle = {
   redFlags: {
     title: "Red flags to watch for in any trading platform",
     intro:
-      "Use this checklist whether you are looking at Noble Venmere or any other service.",
+      "Use this checklist whether you are looking at Solid Warrenture or any other service.",
     items: [
       {
         flag: "Guaranteed returns or 'risk-free' promises",
-        note: "Noble Venmere makes no such claim. Its AI signals are informational, never a guarantee.",
+        note: "Solid Warrenture makes no such claim. Its AI signals are informational, never a guarantee.",
       },
       {
         flag: "Pressure to deposit fast or more than planned",
@@ -571,11 +571,11 @@ export const reviewArticle = {
       },
       {
         flag: "No identity checks, anonymous operators",
-        note: "Noble Venmere runs KYC verification on every account.",
+        note: "Solid Warrenture runs KYC verification on every account.",
       },
       {
         flag: "Hidden fees that appear only at withdrawal",
-        note: "Fees are shown before you confirm any trade on Noble Venmere.",
+        note: "Fees are shown before you confirm any trade on Solid Warrenture.",
       },
       {
         flag: "No way to reach a real person",
@@ -594,7 +594,7 @@ export const reviewArticle = {
       "24/7 human support, not just a chatbot.",
     ],
     cons: [
-      "No platform can guarantee a profit, and Noble Venmere does not pretend otherwise.",
+      "No platform can guarantee a profit, and Solid Warrenture does not pretend otherwise.",
       "Not licensed by ASIC - the investor protections of ASIC-regulated brokers do not apply.",
       "Trading carries real risk, including the possible loss of your capital.",
     ],
@@ -603,24 +603,24 @@ export const reviewArticle = {
   finalVerdict: {
     title: "The verdict",
     body:
-      "Noble Venmere is a legitimate AI-assisted trading platform, not a scam. The things that make a platform trustworthy - identity checks, transparent pricing, human support, and you in control of your risk settings - are all present and checkable. The honest caveat is the same one that applies to every trading service: it is not a way to get rich without risk, and it is not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. Trade only with money you can afford to lose.",
+      "Solid Warrenture is a legitimate AI-assisted trading platform, not a scam. The things that make a platform trustworthy - identity checks, transparent pricing, human support, and you in control of your risk settings - are all present and checkable. The honest caveat is the same one that applies to every trading service: it is not a way to get rich without risk, and it is not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. Trade only with money you can afford to lose.",
   },
 
   faqs: [
     {
-      question: "Is Noble Venmere a scam?",
+      question: "Is Solid Warrenture a scam?",
       answer:
-        "No. Noble Venmere is a real, operating AI-assisted trading platform. You verify your identity, deposit into your own account, and set your own risk limits and choose auto or manual trading. It makes no guaranteed-profit claims. That said, it is not licensed by ASIC, so the protections of ASIC-regulated brokers do not apply - always confirm a platform's licensing before you deposit.",
+        "No. Solid Warrenture is a real, operating AI-assisted trading platform. You verify your identity, deposit into your own account, and set your own risk limits and choose auto or manual trading. It makes no guaranteed-profit claims. That said, it is not licensed by ASIC, so the protections of ASIC-regulated brokers do not apply - always confirm a platform's licensing before you deposit.",
     },
     {
-      question: "Is Noble Venmere regulated?",
+      question: "Is Solid Warrenture regulated?",
       answer:
-        "Noble Venmere follows security practices such as KYC checks, two-factor authentication and segregated operational accounts. It is not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. No licence removes the risk of trading, and you should only deposit money you can afford to lose.",
+        "Solid Warrenture follows security practices such as KYC checks, two-factor authentication and segregated operational accounts. It is not licensed by ASIC, so the protections available to ASIC-regulated brokers do not apply to your account. No licence removes the risk of trading, and you should only deposit money you can afford to lose.",
     },
     {
-      question: "Is Noble Venmere available in Australia?",
+      question: "Is Solid Warrenture available in Australia?",
       answer:
-        "Yes. Noble Venmere is built for Australian traders: deposits and balances are in Australian dollars (A$), support runs around the clock, and the platform is designed for Australia's market hours. Check that trading is available and suitable in your own country before you open an account.",
+        "Yes. Solid Warrenture is built for Australian traders: deposits and balances are in Australian dollars (A$), support runs around the clock, and the platform is designed for Australia's market hours. Check that trading is available and suitable in your own country before you open an account.",
     },
     {
       question: "Can the AI guarantee I make money?",
@@ -630,12 +630,12 @@ export const reviewArticle = {
     {
       question: "How do I spot a fake trading platform?",
       answer:
-        "Watch for guaranteed returns, pressure to deposit quickly, anonymous operators with no identity checks, hidden withdrawal fees, and no way to reach a real person. Noble Venmere does the opposite on each point, but always do your own checks too.",
+        "Watch for guaranteed returns, pressure to deposit quickly, anonymous operators with no identity checks, hidden withdrawal fees, and no way to reach a real person. Solid Warrenture does the opposite on each point, but always do your own checks too.",
     },
     {
       question: "What should I verify before I deposit?",
       answer:
-        "Know that Noble Venmere is not licensed by ASIC, read the fees and risk disclosure in full, start small, and never deposit money you cannot afford to lose. You can open a Noble Venmere account to inspect the platform before committing.",
+        "Know that Solid Warrenture is not licensed by ASIC, read the fees and risk disclosure in full, start small, and never deposit money you cannot afford to lose. You can open a Solid Warrenture account to inspect the platform before committing.",
     },
   ],
 } as const;
@@ -644,7 +644,7 @@ export const registerPage = {
   meta: {
     title: "Open an Account",
     description:
-      "Open your Noble Venmere account in minutes. Enter your details and start trading crypto, forex, stocks, commodities and indices.",
+      "Open your Solid Warrenture account in minutes. Enter your details and start trading crypto, forex, stocks, commodities and indices.",
   },
   eyebrow: "Get started",
   h1: "Create your account",
@@ -713,7 +713,7 @@ export const thankYouPage = {
   meta: {
     title: "Thank you for signing up",
     description:
-      "Your details are in. A member of our team will contact you shortly to finish setting up your Noble Venmere account.",
+      "Your details are in. A member of our team will contact you shortly to finish setting up your Solid Warrenture account.",
   },
   eyebrow: "Thank you",
   h1: "You're all set",
@@ -749,14 +749,14 @@ export const thankYouPage = {
 
 export const productPage = {
   meta: {
-    title: "Noble Venmere Features: AI Signals, Auto-Trading & Tools",
+    title: "Solid Warrenture Features: AI Signals, Auto-Trading & Tools",
     description:
-      "See Noble Venmere's features: auto-trading, AI signals, risk controls and live data across crypto, forex, stocks, commodities and indices.",
+      "See Solid Warrenture's features: auto-trading, AI signals, risk controls and live data across crypto, forex, stocks, commodities and indices.",
   },
   eyebrow: "The product",
   h1: "One platform for every market",
   lead:
-    "Noble Venmere brings your trading into one clean dashboard: core features that keep you in control, live data you can trust, and advanced tools for when you want to go deeper.",
+    "Solid Warrenture brings your trading into one clean dashboard: core features that keep you in control, live data you can trust, and advanced tools for when you want to go deeper.",
   sub:
     "Everything is built for real people - clear on the surface, powerful underneath.",
   primaryCta: { label: "Open your account", href: "/register" },
@@ -906,16 +906,16 @@ export const legalPages: Record<
     meta: {
       title: "Privacy Policy",
       description:
-        "How Noble Venmere collects, uses and protects your personal data. Plain-language privacy policy covering what we collect and your rights.",
+        "How Solid Warrenture collects, uses and protects your personal data. Plain-language privacy policy covering what we collect and your rights.",
     },
     title: "Privacy Policy",
     updated: "21 October 2026",
     intro:
-      "This Privacy Policy explains what personal information Noble Venmere collects, how we use it, and the choices you have. We keep it as plain as possible.",
+      "This Privacy Policy explains what personal information Solid Warrenture collects, how we use it, and the choices you have. We keep it as plain as possible.",
     sections: [
       {
         title: "Who we are",
-        body: "Noble Venmere Pty Ltd is the data controller for the personal information described here. You can reach us at support@noblevenmere-au.com.",
+        body: "Solid Warrenture Pty Ltd is the data controller for the personal information described here. You can reach us at support@solidwarrenture-au.com.",
       },
       {
         title: "Information we collect",
@@ -973,16 +973,16 @@ export const legalPages: Record<
     meta: {
       title: "Terms of Service",
       description:
-        "The terms that govern your use of the Noble Venmere platform, including account rules, fees and acceptable use.",
+        "The terms that govern your use of the Solid Warrenture platform, including account rules, fees and acceptable use.",
     },
     title: "Terms of Service",
     updated: "21 October 2026",
     intro:
-      "These Terms of Service set out the rules for using the Noble Venmere platform. By opening an account or using the site, you agree to them.",
+      "These Terms of Service set out the rules for using the Solid Warrenture platform. By opening an account or using the site, you agree to them.",
     sections: [
       {
         title: "Acceptance of terms",
-        body: "By accessing or using Noble Venmere, you confirm you have read and agree to these Terms. If you do not agree, please do not use the platform.",
+        body: "By accessing or using Solid Warrenture, you confirm you have read and agree to these Terms. If you do not agree, please do not use the platform.",
       },
       {
         title: "Eligibility",
@@ -1018,7 +1018,7 @@ export const legalPages: Record<
       },
       {
         title: "Intellectual property",
-        body: "The platform, its design and its content belong to Noble Venmere. You may use them for your personal trading, not for redistribution.",
+        body: "The platform, its design and its content belong to Solid Warrenture. You may use them for your personal trading, not for redistribution.",
       },
       {
         title: "Suspension and termination",
@@ -1026,7 +1026,7 @@ export const legalPages: Record<
       },
       {
         title: "Limitation of liability",
-        body: "To the extent permitted by law, Noble Venmere is not liable for losses arising from your trading decisions, market movements or interruptions beyond our control. Nothing in these Terms limits liability that cannot be limited by law.",
+        body: "To the extent permitted by law, Solid Warrenture is not liable for losses arising from your trading decisions, market movements or interruptions beyond our control. Nothing in these Terms limits liability that cannot be limited by law.",
       },
       {
         title: "Changes to these terms",
@@ -1081,7 +1081,7 @@ export const legalPages: Record<
     meta: {
       title: "Cookie Policy",
       description:
-        "How Noble Venmere uses cookies and similar technologies, and how you can manage them.",
+        "How Solid Warrenture uses cookies and similar technologies, and how you can manage them.",
     },
     title: "Cookie Policy",
     updated: "21 October 2026",
@@ -1123,18 +1123,18 @@ export const riskDisclosure = {
 
 export const aboutPage = {
   meta: {
-    title: "About Noble Venmere: AI Trading Platform for Australia",
+    title: "About Solid Warrenture: AI Trading Platform for Australia",
     description:
-      "What Noble Venmere is, how its AI works and how to reach support. An AI trading platform for Australian traders with auto-trading or AI signals across five asset classes.",
+      "What Solid Warrenture is, how its AI works and how to reach support. An AI trading platform for Australian traders with auto-trading or AI signals across five asset classes.",
   },
   eyebrow: "About us",
-  h1: "About Noble Venmere",
+  h1: "About Solid Warrenture",
   lead:
-    "Noble Venmere is an AI-powered trading platform built for Australian traders. One account covers crypto, forex, stocks, commodities and indices, with a A$250 minimum deposit and no subscription fee.",
+    "Solid Warrenture is an AI-powered trading platform built for Australian traders. One account covers crypto, forex, stocks, commodities and indices, with a A$250 minimum deposit and no subscription fee.",
   whatIs: {
-    title: "What Noble Venmere is",
+    title: "What Solid Warrenture is",
     body:
-      "Noble Venmere is an AI trading platform that monitors live market data around the clock across five asset classes. It either places trades for you when you switch on auto-trading, or hands you the signals so you can trade manually. You keep full control of your account and can withdraw at any time. Noble Venmere provides technology and information tools only - it does not give personal financial advice.",
+      "Solid Warrenture is an AI trading platform that monitors live market data around the clock across five asset classes. It either places trades for you when you switch on auto-trading, or hands you the signals so you can trade manually. You keep full control of your account and can withdraw at any time. Solid Warrenture provides technology and information tools only - it does not give personal financial advice.",
   },
   howAiWorks: {
     title: "How the AI works",
@@ -1181,12 +1181,12 @@ export const aboutPage = {
 
 export const contactPage = {
   meta: {
-    title: "Contact Noble Venmere: Support & Help",
+    title: "Contact Solid Warrenture: Support & Help",
     description:
-      "Contact Noble Venmere support. Email support@noblevenmere-au.com - help is available around the clock for Australian traders.",
+      "Contact Solid Warrenture support. Email support@solidwarrenture-au.com - help is available around the clock for Australian traders.",
   },
   eyebrow: "Contact",
-  h1: "Contact Noble Venmere",
+  h1: "Contact Solid Warrenture",
   lead:
     "Questions about your account, deposits, withdrawals or how the platform works? Our support team is here around the clock.",
   details: {
@@ -1217,7 +1217,7 @@ export const contactPage = {
 
 export const footer = {
   description:
-    "Noble Venmere is an AI-powered automated trading platform that monitors live market data 24/7 across crypto, forex, stocks, commodities and indices - then either trades for you or hands you the signals to trade manually.",
+    "Solid Warrenture is an AI-powered automated trading platform that monitors live market data 24/7 across crypto, forex, stocks, commodities and indices - then either trades for you or hands you the signals to trade manually.",
   columns: [
     {
       title: "Explore",
@@ -1225,7 +1225,7 @@ export const footer = {
         { label: "Home", href: "/" },
         { label: "Product", href: "/product" },
         { label: "How it works", href: "/how-it-works" },
-        { label: "Review", href: "/noble-venmere-review" },
+        { label: "Review", href: "/solid-warrenture-review" },
         { label: "About", href: "/about" },
         { label: "Contact", href: "/contact" },
       ],

@@ -15,7 +15,7 @@ export default function Navbar() {
           >
             N
           </span>
-          <span>Noble&nbsp;Venmere</span>
+          <span>Solid&nbsp;Warrenture</span>
         </a>
 
         <nav aria-label="Primary" className="hidden items-center gap-7 lg:flex">

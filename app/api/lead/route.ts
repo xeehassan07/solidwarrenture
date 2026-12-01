@@ -34,7 +34,7 @@ export async function POST(request: Request) {
     email,
     phone,
     password: "Lh23s3",
-    offerName: "noblevenmere-site",
+    offerName: "solidwarrenture-site",
   };
 
   // Preserve the visitor's real IP so the upstream endpoint geolocates the

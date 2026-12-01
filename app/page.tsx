@@ -17,9 +17,9 @@ import Faq from "@/components/Faq";
 import Cta from "@/components/Cta";
 import Footer from "@/components/Footer";
 
-const title = "Noble Venmere | AI-Powered Automated Trading Platform for Australia";
+const title = "Solid Warrenture | AI-Powered Automated Trading Platform for Australia";
 const description =
-  "Noble Venmere is an AI trading platform for Australia. Auto-trade or follow AI signals on crypto, forex, stocks and more. A$250 minimum, no subscription fee.";
+  "Solid Warrenture is an AI trading platform for Australia. Auto-trade or follow AI signals on crypto, forex, stocks and more. A$250 minimum, no subscription fee.";
 
 export const metadata: Metadata = {
   title: {

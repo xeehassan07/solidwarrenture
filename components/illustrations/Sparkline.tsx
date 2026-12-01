@@ -4,7 +4,7 @@
  */
 export default function Sparkline({
   values,
-  color = "#7c3aed",
+  color = "#2563eb",
 }: {
   values: number[];
   color?: string;

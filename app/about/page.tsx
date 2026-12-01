@@ -68,7 +68,7 @@ export default function AboutPage() {
           description={aboutPage.lead}
         />
 
-        {/* What Noble Venmere is */}
+        {/* What Solid Warrenture is */}
         <section className="py-16 sm:py-20">
           <Container>
             <div className="max-w-3xl">

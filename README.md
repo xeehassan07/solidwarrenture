@@ -1,6 +1,6 @@
-# Noble Venmere - Landing Page
+# Solid Warrenture - Landing Page
 
-A production-grade, SEO/AEO/GEO-optimized landing page for the **"Noble Venmere"**
+A production-grade, SEO/AEO/GEO-optimized landing page for the **"Solid Warrenture"**
 keyword, built with **Next.js 16 (App Router) + TypeScript + Tailwind CSS v4** and
 targeting **Australia** (AUD pricing, `en_AU` locale, ASIC-aware disclosure).
 
@@ -32,7 +32,7 @@ every one of them:
 - **SEO** - correct metadata, canonical URL, `sitemap.xml`, `robots.txt`, semantic
   HTML, one focused `h1`, fast static rendering (server components, no client JS),
   accessible markup, internal anchor navigation.
-- **AEO (answer engines)** - a dedicated **"What is Noble Venmere?"** definition
+- **AEO (answer engines)** - a dedicated **"What is Solid Warrenture?"** definition
   (first sentence is a complete answer), a 10-question FAQ where every answer is
   concise and self-contained, and `FAQPage` + `HowTo` schema so engines can lift
   answers without parsing the whole page.
@@ -61,12 +61,12 @@ must be swapped for your real, verifiable data:
 
 1. **Domain** - `lib/site.ts` → `site.url`. Set `NEXT_PUBLIC_SITE_URL` in your
    environment (e.g. `.env.local` or Vercel) to your production domain (the default
-   is `https://noblevenmere-au.com`).
+   is `https://solidwarrenture-au.com`).
 2. **Metrics** - `lib/content.ts` → `stats`, `pricing` minimums, and the
    `reviews` quotes. Replace with real numbers and genuine testimonials.
 3. **Contact & socials** - `lib/site.ts` → `contact` and `social` URLs (email,
    phone and social handles are placeholders).
-4. **Legal entity** - `lib/site.ts` → `legalName` ("Noble Venmere Pty Ltd" is a
+4. **Legal entity** - `lib/site.ts` → `legalName` ("Solid Warrenture Pty Ltd" is a
    placeholder; use your real registered entity and ABN).
 5. **Legal pages** - the footer links to `/privacy`, `/terms`, `/risk`, `/cookies`.
    Review these for your actual regulatory position before launch.
