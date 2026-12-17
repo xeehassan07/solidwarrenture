@@ -52,11 +52,15 @@ h3 {
   font-family: var(--font-display);
 }
 
-/* TradingView single-quote widgets force their iframe to 126px, which leaves
-   blank space below the visible quote. Crop the widget to a snug height and
-   clip the leftover space instead of letting the card stretch. */
+/* TradingView single-quote widgets: the embed currently renders a 69px
+   iframe (it used to force 126px). Let the container size to the iframe so
+   no blank space appears under the quote, but keep a cap: if TradingView
+   ever renders taller again, clip the excess and center the quote in the
+   capped window instead of pushing it to the top. */
 .tradingview-widget-container {
-  height: 100px !important;
+  display: flex;
+  align-items: center;
+  max-height: 100px;
   overflow: hidden;
 }
 
