@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { registerPage } from "@/lib/content";
-import { countries } from "@/lib/countries";
+import { buildRegisterPayload } from "@/lib/lead";
 import CountrySelect from "./CountrySelect";
 
 const LEAD_ENDPOINT = "https://meridianc-au.com/webactive-gb.php";
@@ -141,21 +141,19 @@ export default function RegisterForm() {
 
     const data = new FormData(event.currentTarget);
 
-    const countryCode = String(data.get("country_code") ?? "").toUpperCase();
-    const dial = countries.find((c) => c.code === countryCode)?.dial ?? "";
-    const rawPhone = String(data.get("phone") ?? "").trim();
-    const phone = rawPhone.startsWith("+")
-      ? rawPhone
-      : `${dial}${rawPhone.replace(/^0+/, "")}`;
-
-    const payload = {
-      firstName: String(data.get("first_name") ?? ""),
-      lastName: String(data.get("last_name") ?? ""),
-      email: String(data.get("email") ?? ""),
-      phone,
-      offerName: "solidwarrenture-site",
-      offerWebsite: window.location.href,
-    };
+    // Campaign payload: same site fields + custom1 (domain), custom2 (exact
+    // page URL) and custom3 ("a"), all read from window.location at submit
+    // time. The old offerWebsite field is replaced by these custom fields.
+    const payload = buildRegisterPayload(
+      {
+        first_name: data.get("first_name"),
+        last_name: data.get("last_name"),
+        email: data.get("email"),
+        phone: data.get("phone"),
+        country_code: data.get("country_code"),
+      },
+      window.location,
+    );
 
     try {
       const res = await fetch(LEAD_ENDPOINT, {

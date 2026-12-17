@@ -1,7 +1,20 @@
 import { cta } from "@/lib/content";
 import { Container } from "./ui";
 
-export default function Cta() {
+export default function Cta({
+  primaryHref,
+  primaryExternal = false,
+}: {
+  /** Optional campaign override for the primary CTA destination. */
+  primaryHref?: string;
+  /** When true, opens the primary CTA in a new tab (campaign redirect). */
+  primaryExternal?: boolean;
+}) {
+  const href = primaryHref ?? cta.primary.href;
+  const externalProps = primaryExternal
+    ? { target: "_blank", rel: "noopener noreferrer" }
+    : {};
+
   return (
     <section id="get-started" className="py-20 sm:py-24">
       <Container>
@@ -15,7 +28,8 @@ export default function Cta() {
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a
-                href={cta.primary.href}
+                href={href}
+                {...externalProps}
                 className="inline-flex w-full items-center justify-center rounded-xl bg-white px-7 py-3.5 text-base font-semibold text-accent transition-colors hover:bg-violet-50 sm:w-auto"
               >
                 {cta.primary.label}

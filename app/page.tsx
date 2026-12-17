@@ -58,7 +58,9 @@ export default function Home() {
         <RightForYou />
         <Reviews />
         <Faq />
-        <Cta />
+        {/* Campaign redirect: this homepage primary CTA opens the 360 site in a
+            new tab. Sub-pages keep the default /register destination. */}
+        <Cta primaryHref="https://vectorai360.com/" primaryExternal />
       </main>
       <Footer />
     </>
