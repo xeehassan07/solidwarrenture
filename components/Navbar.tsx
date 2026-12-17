@@ -1,42 +1,108 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import Link from "next/link";
 import { nav } from "@/lib/content";
 import { Container } from "./ui";
 
+function MenuIcon() {
+  return (
+    <svg className="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden>
+      <path
+        fillRule="evenodd"
+        d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"
+        clipRule="evenodd"
+      />
+    </svg>
+  );
+}
+
+function CloseIcon() {
+  return (
+    <svg className="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden>
+      <path d="M6.28 5.22a.75.75 0 00-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 101.06 1.06L10 11.06l3.72 3.72a.75.75 0 101.06-1.06L11.06 10l3.72-3.72a.75.75 0 00-1.06-1.06L10 8.94 6.28 5.22z" />
+    </svg>
+  );
+}
+
 export default function Navbar() {
+  const [open, setOpen] = useState(false);
+
+  // Close the menu on Escape for keyboard users.
+  useEffect(() => {
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") setOpen(false);
+    }
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, []);
+
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-white/90 backdrop-blur">
-      <Container className="flex h-16 items-center justify-between">
-        <a
+      <Container className="flex h-16 items-center justify-between gap-3">
+        <Link
           href="/"
-          className="flex items-center gap-2.5 font-semibold tracking-tight text-foreground"
+          className="flex min-w-0 items-center gap-2.5 font-semibold tracking-tight text-foreground"
         >
           <span
-            className="grid h-8 w-8 place-items-center rounded-lg bg-accent text-sm font-bold text-white"
+            className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-accent text-sm font-bold text-white"
             aria-hidden
           >
             N
           </span>
-          <span>Solid&nbsp;Warrenture</span>
-        </a>
+          {/* Icon-only brand on the narrowest screens so nothing overlaps. */}
+          <span className="hidden truncate sm:inline">Solid&nbsp;Warrenture</span>
+        </Link>
 
         <nav aria-label="Primary" className="hidden items-center gap-7 lg:flex">
           {nav.links.map((link) => (
-            <a
+            <Link
               key={link.href}
               href={link.href}
               className="text-sm font-medium text-muted transition-colors hover:text-foreground"
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
 
-        <a
-          href={nav.cta.href}
-          className="rounded-xl bg-accent px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent-2"
-        >
-          {nav.cta.label}
-        </a>
+        <div className="flex shrink-0 items-center gap-2.5">
+          <Link
+            href={nav.cta.href}
+            className="rounded-xl bg-accent px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent-2"
+          >
+            {nav.cta.label}
+          </Link>
+
+          <button
+            type="button"
+            onClick={() => setOpen((o) => !o)}
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            aria-label={open ? "Close menu" : "Open menu"}
+            className="grid h-10 w-10 shrink-0 place-items-center rounded-lg border border-border bg-white text-foreground lg:hidden"
+          >
+            {open ? <CloseIcon /> : <MenuIcon />}
+          </button>
+        </div>
       </Container>
+
+      {open ? (
+        <div id="mobile-menu" className="border-t border-border bg-white lg:hidden">
+          <nav aria-label="Mobile" className="flex flex-col px-4 py-3">
+            {nav.links.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                onClick={() => setOpen(false)}
+                className="rounded-lg px-3 py-3 text-base font-medium text-muted transition-colors hover:bg-surface-2 hover:text-foreground"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+        </div>
+      ) : null}
     </header>
   );
 }
