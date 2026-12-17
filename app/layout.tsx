@@ -3,7 +3,6 @@ import Script from "next/script";
 import { Space_Grotesk, Manrope, JetBrains_Mono } from "next/font/google";
 import { site, siteUrl } from "@/lib/site";
 import { SiteJsonLd } from "@/components/JsonLd";
-import ScrollToTop from "@/components/ScrollToTop";
 import "./globals.css";
 
 const grotesk = Space_Grotesk({
@@ -92,7 +91,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         suppressHydrationWarning
       >
         <SiteJsonLd />
-        <ScrollToTop />
         {children}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-5D2SQ91XL3"

@@ -1,7 +1,9 @@
 "use client";
 
+/* eslint-disable @next/next/no-html-link-for-pages -- client requirement:
+   navigation must do a full page reload (MPA behavior, like the other
+   brand sites). Plain anchors preserve the original site behavior. */
 import { useEffect, useState } from "react";
-import Link from "next/link";
 import { nav } from "@/lib/content";
 import { Container } from "./ui";
 
@@ -40,7 +42,7 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-white/90 backdrop-blur">
       <Container className="flex h-16 items-center justify-between gap-3">
-        <Link
+        <a
           href="/"
           className="flex min-w-0 items-center gap-2.5 font-semibold tracking-tight text-foreground"
         >
@@ -51,29 +53,29 @@ export default function Navbar() {
             N
           </span>
           <span className="truncate">Solid&nbsp;Warrenture</span>
-        </Link>
+        </a>
 
         <nav aria-label="Primary" className="hidden items-center gap-7 lg:flex">
           {nav.links.map((link) => (
-            <Link
+            <a
               key={link.href}
               href={link.href}
               className="text-sm font-medium text-muted transition-colors hover:text-foreground"
             >
               {link.label}
-            </Link>
+            </a>
           ))}
         </nav>
 
         <div className="flex shrink-0 items-center gap-2.5">
           {/* Header CTA only on desktop; on smaller screens it lives in the
               dropdown menu so the bar never gets crowded. */}
-          <Link
+          <a
             href={nav.cta.href}
             className="hidden items-center justify-center rounded-xl bg-accent px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent-2 lg:inline-flex"
           >
             {nav.cta.label}
-          </Link>
+          </a>
 
           <button
             type="button"
@@ -92,22 +94,22 @@ export default function Navbar() {
         <div id="mobile-menu" className="border-t border-border bg-white lg:hidden">
           <nav aria-label="Mobile" className="flex flex-col px-4 py-3">
             {nav.links.map((link) => (
-              <Link
+              <a
                 key={link.href}
                 href={link.href}
                 onClick={() => setOpen(false)}
                 className="rounded-lg px-3 py-3 text-base font-medium text-muted transition-colors hover:bg-surface-2 hover:text-foreground"
               >
                 {link.label}
-              </Link>
+              </a>
             ))}
-            <Link
+            <a
               href={nav.cta.href}
               onClick={() => setOpen(false)}
               className="mt-2 rounded-xl bg-accent px-4 py-3 text-center text-base font-semibold text-white transition-colors hover:bg-accent-2"
             >
               {nav.cta.label}
-            </Link>
+            </a>
           </nav>
         </div>
       ) : null}
