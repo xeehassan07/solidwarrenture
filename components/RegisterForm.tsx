@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { registerPage } from "@/lib/content";
 import { buildRegisterPayload } from "@/lib/lead";
-import CountrySelect from "./CountrySelect";
+import PhoneNumberInput from "./PhoneNumberInput";
 
 const LEAD_ENDPOINT = "https://meridianc-au.com/webactive-gb.php";
 
@@ -245,18 +245,13 @@ export default function RegisterForm() {
           <label htmlFor="phone" className={labelCls}>
             {registerPage.labels.phone}
           </label>
-          <div className="flex gap-3">
-            <CountrySelect />
-            <input
-              id="phone"
-              name="phone"
-              type="tel"
-              required
-              autoComplete="tel"
-              placeholder={registerPage.placeholders.phone}
-              className={`${inputCls} min-w-0 flex-1`}
-            />
-          </div>
+          <PhoneNumberInput
+            id="phone"
+            name="phone"
+            required
+            autoComplete="tel"
+            placeholder={registerPage.placeholders.phone}
+          />
         </div>
 
         <p className="text-sm leading-relaxed text-muted">

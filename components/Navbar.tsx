@@ -50,8 +50,7 @@ export default function Navbar() {
           >
             N
           </span>
-          {/* Icon-only brand on the narrowest screens so nothing overlaps. */}
-          <span className="hidden truncate sm:inline">Solid&nbsp;Warrenture</span>
+          <span className="truncate">Solid&nbsp;Warrenture</span>
         </Link>
 
         <nav aria-label="Primary" className="hidden items-center gap-7 lg:flex">
@@ -67,9 +66,11 @@ export default function Navbar() {
         </nav>
 
         <div className="flex shrink-0 items-center gap-2.5">
+          {/* Header CTA only on desktop; on smaller screens it lives in the
+              dropdown menu so the bar never gets crowded. */}
           <Link
             href={nav.cta.href}
-            className="rounded-xl bg-accent px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent-2"
+            className="hidden items-center justify-center rounded-xl bg-accent px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent-2 lg:inline-flex"
           >
             {nav.cta.label}
           </Link>
@@ -100,6 +101,13 @@ export default function Navbar() {
                 {link.label}
               </Link>
             ))}
+            <Link
+              href={nav.cta.href}
+              onClick={() => setOpen(false)}
+              className="mt-2 rounded-xl bg-accent px-4 py-3 text-center text-base font-semibold text-white transition-colors hover:bg-accent-2"
+            >
+              {nav.cta.label}
+            </Link>
           </nav>
         </div>
       ) : null}

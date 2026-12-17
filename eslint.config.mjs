@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Separate sibling projects kept inside this workspace folder:
+    "Zephgain/**",
+    ".shots/**",
   ]),
 ]);
 
