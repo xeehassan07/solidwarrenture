@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     telephone: false,
   },
   verification: {
-    google: "xYzbZMWlbtQcjumr579Gh8YqalPgsNbydv2uKyYLPOY",
+    google: "NKxixBzkf1JgcdAetVJ2X9Q9ZLfISJcoqajdXbKujLo",
   },
 };
 
@@ -93,7 +93,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SiteJsonLd />
         {children}
         <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-5D2SQ91XL3"
+          src="https://www.googletagmanager.com/gtag/js?id=G-6Z2D9E98CF"
           strategy="lazyOnload"
         />
         <Script id="google-analytics" strategy="lazyOnload">
@@ -102,7 +102,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
 
-            gtag('config', 'G-5D2SQ91XL3');
+            gtag('config', 'G-6Z2D9E98CF');
           `}
         </Script>
       </body>
